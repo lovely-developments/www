@@ -1,19 +1,16 @@
 <!DOCTYPE html>
-<html lang="en-GB" class="scroll-smooth">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Lovely Developments | Drink Development, Short-Run Production & Technical Support</title>
+  <title>Lovely Developments | Drink Development, Short-Run Production &amp; Technical Support</title>
   <meta name="description" content="Lovely Developments helps drinks brands develop, refine, test and produce commercially viable beverages, with short-run canning and bottling, ingredient sourcing, compliance support and lab testing near Bristol." />
   <meta name="keywords" content="drink development UK, beverage product development, short run canning, small batch bottling, drink recipe development, SALSA approved drinks production, RTD drink development, functional beverage development, botanical drinks, lab testing drinks UK, drinks compliance UK" />
   <link rel="canonical" href="https://lovelydevelopments.co.uk/" />
 
-  <!-- Matching LD Monogram SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='%230E4D45' stroke='%23B8860B' stroke-width='3'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-weight='800' font-size='27' letter-spacing='1' fill='%23FFFFFF'%3ELD%3C/text%3E%3C/svg%3E" />
-
   <!-- Open Graph -->
-  <meta property="og:title" content="Lovely Developments | Drink Development & Short-Run Production" />
+  <meta property="og:title" content="Lovely Developments | Drink Development &amp; Short-Run Production" />
   <meta property="og:description" content="Recipe development, ingredient sourcing, short-run canning and bottling, compliance support and lab testing for drinks brands." />
   <meta property="og:image" content="https://lovelydevelopments.co.uk/top-image.jpg" />
   <meta property="og:type" content="website" />
@@ -21,8 +18,16 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Lovely Developments | Drink Development & Short-Run Production" />
+  <meta name="twitter:title" content="Lovely Developments | Drink Development &amp; Short-Run Production" />
   <meta name="twitter:description" content="Helping drinks brands create, refine, test and produce commercially viable beverages near Bristol." />
+
+  <!-- Inline SVG Monogram Favicon (Emerald #0E4D45, Brass Border #B8860B, White LD) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='10' fill='%230E4D45' stroke='%23B8860B' stroke-width='4'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='Arial,Helvetica,sans-serif' font-weight='800' font-size='27' letter-spacing='1'%3ELD%3C/text%3E%3C/svg%3E" />
+
+  <!-- Optional Typography (Falls back cleanly to system UI & monospace fonts offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Structured Data (JSON-LD LocalBusiness) -->
   <script type="application/ld+json">
@@ -41,630 +46,1562 @@
       "postalCode": "BS48 3RW",
       "addressCountry": "GB"
     },
-    "areaServed": "GB",
-    "knowsAbout": [
-      "Drink recipe development",
-      "Short-run canning and bottling",
-      "SALSA approved beverage production",
-      "Botanical distillation and hydrosols",
-      "UK drinks compliance and UKAS lab testing"
-    ],
-    "description": "Drink development, recipe refinement, short-run production, ingredient sourcing, compliance support and lab testing for beverage brands."
+    "description": "Drink development, recipe refinement, short-run production, ingredient sourcing, compliance support and lab testing for beverage brands near Bristol."
   }
   </script>
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          screens: {
-            navbp: '1140px',
-          },
-          colors: {
-            emeraldbrand: {
-              950: '#093630',
-              900: '#0E4D45',
-              800: '#135D54',
-              700: '#187267',
-              100: '#E6F2F0',
-              50: '#F0F7F6',
-            },
-            brass: {
-              600: '#9A6F09',
-              500: '#B8860B',
-              400: '#C59B27',
-              100: '#FBF6E8',
-            },
-            slateink: {
-              900: '#0F172A',
-              800: '#1E293B',
-              600: '#475569',
-              500: '#64748B',
-              300: '#CBD5E1',
-              200: '#E2E8F0',
-              100: '#F1F5F9',
-              50: '#F8FAFC',
-            }
-          },
-          fontFamily: {
-            display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
-            sans: ['Inter', 'system-ui', 'sans-serif'],
-            mono: ['"JetBrains Mono"', 'monospace'],
-          }
-        }
-      }
-    };
-  </script>
+  <!-- 100% Self-Contained Vanilla CSS -->
   <style>
-    .tech-grid-bg {
-      background-color: #F8FAFC;
-      background-image:
-        linear-gradient(to right, rgba(14, 77, 69, 0.045) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(14, 77, 69, 0.045) 1px, transparent 1px);
-      background-size: 28px 28px;
+    :root {
+      --emerald-950: #093630;
+      --emerald-900: #0E4D45;
+      --emerald-800: #136258;
+      --emerald-100: #DDF0EC;
+      --emerald-50: #F0F8F6;
+      --brass-600: #9A6F08;
+      --brass-500: #B8860B;
+      --brass-400: #D4A42A;
+      --brass-100: #FBF5E4;
+      --slate-900: #0F172A;
+      --slate-800: #1E293B;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --slate-500: #64748B;
+      --slate-300: #CBD5E1;
+      --slate-200: #E2E8F0;
+      --slate-100: #F1F5F9;
+      --slate-50: #F8FAFC;
+      --white: #FFFFFF;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.07);
+      --radius: 6px;
+      --max-width: 1240px;
     }
-    .spec-shadow {
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -6px rgba(14, 77, 69, 0.08);
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--white);
+      color: var(--slate-900);
+      line-height: 1.6;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      display: inline-block;
+      vertical-align: middle;
+    }
+
+    a {
+      color: var(--emerald-900);
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* Top Utility Bar */
+    .utility-bar {
+      background-color: var(--emerald-950);
+      color: var(--emerald-100);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 0.03em;
+      border-bottom: 1px solid var(--emerald-800);
+    }
+
+    .utility-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 20px;
+      padding: 8px 0;
+    }
+
+    .utility-left, .utility-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 14px;
+    }
+
+    .status-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--brass-400);
+      margin-right: 6px;
+    }
+
+    .utility-badge {
+      color: var(--brass-400);
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .utility-sep {
+      color: var(--emerald-800);
+    }
+
+    .utility-bar a {
+      color: var(--emerald-100);
+      transition: color 0.15s ease;
+    }
+
+    .utility-bar a:hover {
+      color: var(--brass-400);
+    }
+
+    /* Sticky Masthead Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 2px solid var(--emerald-900);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+      min-height: 76px;
+      padding: 12px 0;
+    }
+
+    .brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      flex-shrink: 0;
+      color: var(--slate-900);
+    }
+
+    .ld-monogram {
+      width: 44px;
+      height: 44px;
+      border-radius: 6px;
+      background-color: var(--emerald-900);
+      border: 2px solid var(--brass-500);
+      color: var(--white);
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: 0.04em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text-wrap {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-weight: 800;
+      font-size: 15.5px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--emerald-950);
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--slate-600);
+      margin-top: 2px;
+      white-space: nowrap;
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .desktop-nav a {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--slate-700);
+      white-space: nowrap;
+      padding: 6px 0;
+      border-bottom: 2px solid transparent;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .desktop-nav a:hover {
+      color: var(--emerald-900);
+      border-bottom-color: var(--brass-500);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 13.5px;
+      line-height: 1.2;
+      padding: 12px 20px;
+      border-radius: var(--radius);
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--emerald-900);
+      border-color: var(--emerald-950);
+      color: var(--white);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--emerald-800);
+      color: var(--white);
+    }
+
+    .btn-outline {
+      background-color: var(--white);
+      border-color: var(--slate-300);
+      color: var(--slate-900);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--emerald-900);
+      background-color: var(--emerald-50);
+      color: var(--emerald-950);
+    }
+
+    .btn-brass {
+      background-color: var(--white);
+      border-color: var(--white);
+      color: var(--emerald-950);
+    }
+
+    .btn-brass:hover {
+      background-color: var(--brass-100);
+      border-color: var(--brass-400);
+    }
+
+    .mobile-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius);
+      border: 1.5px solid var(--slate-300);
+      background-color: var(--white);
+      color: var(--slate-900);
+      cursor: pointer;
+    }
+
+    .mobile-drawer {
+      display: none;
+      border-top: 1px solid var(--slate-200);
+      padding: 12px 0 16px;
+    }
+
+    .mobile-drawer.open {
+      display: block;
+    }
+
+    .mobile-drawer a {
+      display: block;
+      padding: 10px 12px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--slate-800);
+      border-radius: var(--radius);
+    }
+
+    .mobile-drawer a:hover {
+      background-color: var(--emerald-50);
+      color: var(--emerald-900);
+    }
+
+    /* Hero Section */
+    .hero-section {
+      background-color: var(--slate-50);
+      background-image:
+        linear-gradient(to right, rgba(203, 213, 225, 0.35) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(203, 213, 225, 0.35) 1px, transparent 1px);
+      background-size: 32px 32px;
+      border-bottom: 1px solid var(--slate-300);
+      padding: 56px 0 64px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .eyebrow-pill {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--white);
+      border: 1px solid var(--slate-300);
+      border-left: 4px solid var(--emerald-900);
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--emerald-950);
+      margin-bottom: 20px;
+    }
+
+    .eyebrow-pill span.accent {
+      color: var(--brass-600);
+    }
+
+    .hero-title {
+      font-size: clamp(2.1rem, 4vw, 3.25rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--slate-900);
+      margin: 0 0 18px;
+    }
+
+    .hero-lead {
+      font-size: 1.1rem;
+      line-height: 1.65;
+      color: var(--slate-600);
+      margin: 0 0 28px;
+      max-width: 640px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Technical Capability Record Card (Right Hero Column) */
+    .spec-card {
+      background-color: var(--white);
+      border: 1.5px solid var(--emerald-900);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+
+    .spec-card-header {
+      background-color: var(--emerald-900);
+      color: var(--white);
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 2px solid var(--brass-500);
+    }
+
+    .spec-card-kicker {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brass-400);
+    }
+
+    .spec-card-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .doc-ref-badge {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      background-color: var(--emerald-950);
+      border: 1px solid var(--emerald-800);
+      color: var(--emerald-100);
+      padding: 4px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+
+    .spec-table th,
+    .spec-table td {
+      padding: 11px 16px;
+      border-bottom: 1px solid var(--slate-200);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .spec-table tr:last-child th,
+    .spec-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .spec-table tr:nth-child(even) {
+      background-color: var(--slate-50);
+    }
+
+    .spec-table th {
+      width: 36%;
+      font-weight: 700;
+      color: var(--slate-700);
+      border-right: 1px solid var(--slate-200);
+      font-size: 12.5px;
+    }
+
+    .spec-table td {
+      color: var(--slate-800);
+      line-height: 1.45;
+    }
+
+    /* Section Scaffolding */
+    .section {
+      padding: 68px 0;
+      border-bottom: 1px solid var(--slate-300);
+    }
+
+    .section-compact {
+      padding: 44px 0;
+      border-bottom: 1px solid var(--slate-300);
+    }
+
+    .bg-white { background-color: var(--white); }
+    .bg-tint { background-color: var(--slate-50); }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px 32px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid var(--emerald-900);
+      margin-bottom: 32px;
+    }
+
+    .section-kicker {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--emerald-800);
+      margin-bottom: 4px;
+    }
+
+    .section-title {
+      font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.015em;
+      color: var(--slate-900);
+      margin: 0;
+    }
+
+    .section-desc {
+      font-size: 14.5px;
+      color: var(--slate-600);
+      max-width: 480px;
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Grids */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
+
+    .split-7-5 {
+      display: grid;
+      grid-template-columns: 1.35fr 0.95fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .split-5-7 {
+      display: grid;
+      grid-template-columns: 0.95fr 1.25fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    /* Cards */
+    .card {
+      background-color: var(--white);
+      border: 1px solid var(--slate-300);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .card-top-emerald {
+      border-top: 4px solid var(--emerald-900);
+    }
+
+    .card-top-brass {
+      border-top: 4px solid var(--brass-500);
+    }
+
+    .card-code {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--brass-600);
+      margin-bottom: 6px;
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--slate-900);
+      margin: 0 0 12px;
+      line-height: 1.3;
+    }
+
+    .card p {
+      font-size: 14.5px;
+      color: var(--slate-600);
+      margin: 0 0 12px;
+      line-height: 1.6;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Checklists */
+    .check-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .check-list li {
+      position: relative;
+      padding-left: 24px;
+      font-size: 14px;
+      color: var(--slate-700);
+      line-height: 1.5;
+      margin-bottom: 9px;
+    }
+
+    .check-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-weight: 800;
+      color: var(--emerald-900);
+    }
+
+    .check-list-lg li {
+      font-size: 15px;
+      margin-bottom: 11px;
+      font-weight: 500;
+      color: var(--slate-800);
+    }
+
+    /* Data Tables (Short-Run Limits & Guide Pricing) */
+    .panel-box {
+      background-color: var(--white);
+      border: 1px solid var(--slate-300);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .panel-box-brass {
+      border-top: 4px solid var(--brass-500);
+    }
+
+    .panel-header-dark {
+      background-color: var(--emerald-900);
+      color: var(--white);
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid var(--emerald-950);
+    }
+
+    .panel-header-light {
+      background-color: var(--slate-50);
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid var(--slate-200);
+    }
+
+    .panel-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    .panel-tag-dark {
+      background-color: var(--emerald-950);
+      border: 1px solid var(--emerald-800);
+      color: var(--emerald-100);
+    }
+
+    .panel-tag-brass {
+      background-color: var(--brass-100);
+      border: 1px solid rgba(184, 134, 11, 0.35);
+      color: var(--brass-600);
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    .data-table thead th {
+      background-color: var(--emerald-900);
+      color: var(--white);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 11px 18px;
+      text-align: left;
+      border-bottom: 1px solid var(--emerald-950);
+    }
+
+    .data-table thead th.text-right,
+    .data-table tbody td.text-right {
+      text-align: right;
+    }
+
+    .data-table tbody th,
+    .data-table tbody td {
+      padding: 13px 18px;
+      border-bottom: 1px solid var(--slate-200);
+      vertical-align: top;
+      line-height: 1.5;
+    }
+
+    .data-table tbody tr:last-child th,
+    .data-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .data-table tbody tr:nth-child(even) {
+      background-color: var(--slate-50);
+    }
+
+    .data-table tbody th {
+      width: 34%;
+      text-align: left;
+      font-weight: 700;
+      color: var(--slate-800);
+      border-right: 1px solid var(--slate-200);
+      font-size: 13.5px;
+    }
+
+    .rate-figure {
+      font-family: var(--font-mono);
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--emerald-900);
+      display: block;
+    }
+
+    .rate-sub {
+      font-size: 11.5px;
+      color: var(--slate-500);
+      display: block;
+    }
+
+    .pricing-footnote {
+      background-color: var(--brass-100);
+      border-top: 1px solid var(--slate-200);
+      padding: 16px 20px;
+      font-size: 12.5px;
+      color: var(--slate-700);
+      line-height: 1.55;
+    }
+
+    .pricing-footnote p {
+      margin: 0 0 8px;
+    }
+
+    .pricing-footnote p:last-child {
+      margin-bottom: 0;
+    }
+
+    .pricing-highlight-line {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--emerald-950);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    /* Fast-Track Samples Banner */
+    .samples-banner {
+      margin-top: 32px;
+      background-color: var(--emerald-950);
+      color: var(--white);
+      border: 2px solid var(--emerald-900);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+
+    .samples-banner-bar {
+      background-color: var(--emerald-900);
+      padding: 10px 24px;
+      border-bottom: 1px solid var(--emerald-800);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .samples-banner-body {
+      padding: 26px 24px;
+      display: grid;
+      grid-template-columns: 1.5fr 0.6fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .samples-banner-body h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--white);
+      margin: 0 0 8px;
+    }
+
+    .samples-banner-body p {
+      font-size: 14.5px;
+      color: var(--emerald-100);
+      margin: 0 0 10px;
+      line-height: 1.6;
+    }
+
+    .samples-banner-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .samples-banner-cta {
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    /* Figure Showcase Card */
+    .figure-frame {
+      margin: 0;
+      background-color: var(--white);
+      border: 1px solid var(--slate-300);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+
+    .figure-header {
+      background-color: var(--emerald-950);
+      color: var(--white);
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      border-bottom: 1px solid var(--emerald-800);
+    }
+
+    .figure-frame img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background-color: var(--emerald-900);
+    }
+
+    .figure-caption {
+      padding: 12px 16px;
+      background-color: var(--slate-50);
+      border-top: 1px solid var(--slate-200);
+      font-size: 12.5px;
+      color: var(--slate-600);
+      line-height: 1.5;
+    }
+
+    /* Workflow Steps */
+    .step-card {
+      background-color: var(--slate-50);
+      border: 1px solid var(--slate-300);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+
+    .step-card-final {
+      border-bottom: 4px solid var(--brass-500);
+    }
+
+    .step-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .step-badge {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      background-color: var(--emerald-900);
+      color: var(--white);
+      padding: 4px 9px;
+      border-radius: 4px;
+    }
+
+    .step-badge-brass {
+      background-color: var(--brass-500);
+    }
+
+    .step-phase {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--slate-500);
+      letter-spacing: 0.05em;
+    }
+
+    .step-card h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--slate-900);
+      margin: 0 0 8px;
+    }
+
+    .step-card p {
+      font-size: 14px;
+      color: var(--slate-600);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Forms & Contact */
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--slate-700);
+      margin-bottom: 6px;
+    }
+
+    .req-star {
+      color: var(--brass-600);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 11px 14px;
+      font-family: var(--font-sans);
+      font-size: 14.5px;
+      color: var(--slate-900);
+      background-color: var(--slate-50);
+      border: 1.5px solid var(--slate-300);
+      border-radius: var(--radius);
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .form-control:focus {
+      outline: none;
+      background-color: var(--white);
+      border-color: var(--emerald-900);
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    /* Thank-You Toast Popup (?s=1) */
+    #thank-you-popup {
+      display: none;
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 9999;
+      background-color: var(--emerald-950);
+      color: var(--white);
+      border: 2px solid var(--brass-500);
+      border-radius: var(--radius);
+      padding: 14px 22px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+      font-size: 14px;
+      font-weight: 600;
+      max-width: calc(100% - 32px);
+      text-align: center;
+    }
+
+    #thank-you-popup.visible {
+      display: block;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--emerald-950);
+      color: var(--emerald-100);
+      border-top: 4px solid var(--brass-500);
+      padding: 48px 0 36px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 0.6fr;
+      gap: 32px;
+      align-items: center;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--emerald-800);
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .footer-title {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--white);
+    }
+
+    .footer-sub {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--brass-400);
+    }
+
+    .footer-contact {
+      font-size: 14px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .footer-contact a {
+      color: var(--white);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .footer-contact a:hover {
+      color: var(--brass-400);
+    }
+
+    .salsa-box {
+      text-align: right;
+    }
+
+    .salsa-badge-card {
+      display: inline-block;
+      background-color: var(--white);
+      padding: 10px 14px;
+      border-radius: var(--radius);
+      margin-bottom: 8px;
+    }
+
+    .salsa-badge-card img {
+      width: 130px;
+      height: auto;
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: rgba(221, 240, 236, 0.78);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1120px) {
+      .desktop-nav {
+        display: none;
+      }
+      .mobile-toggle {
+        display: inline-flex;
+      }
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid,
+      .split-7-5,
+      .split-5-7,
+      .grid-2,
+      .samples-banner-body,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .samples-banner-cta {
+        justify-content: flex-start;
+      }
+
+      .salsa-box {
+        text-align: left;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 16px;
+      }
+
+      .grid-3,
+      .form-grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .brand-sub {
+        display: none;
+      }
+
+      .hero-section {
+        padding: 36px 0 44px;
+      }
+
+      .section {
+        padding: 48px 0;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .header-actions .btn {
+        width: auto;
+        padding: 10px 14px;
+        font-size: 12.5px;
+      }
     }
   </style>
 </head>
-<body class="bg-slateink-50 text-slateink-800 font-sans antialiased selection:bg-emeraldbrand-100 selection:text-emeraldbrand-900">
+<body>
 
-  <!-- NETLIFY FORM SUBMISSION CONFIRMATION POPUP (?s=1) -->
-  <div id="thank-you-popup" role="status" aria-live="polite"
-    class="hidden fixed top-5 left-1/2 -translate-x-1/2 z-50 bg-emeraldbrand-900 text-white border-2 border-brass-400 px-6 py-3.5 rounded-md shadow-xl font-medium text-sm sm:text-base max-w-[calc(100%-2rem)] text-center">
-    <span class="font-mono text-brass-400 font-bold mr-2">CONFIRMED //</span>
-    Thank you for your enquiry. We’ll be in touch soon.
+  <!-- Netlify ?s=1 Submission Confirmation Banner -->
+  <div id="thank-you-popup" role="status" aria-live="polite">
+    &#10003; Thank you for your enquiry. We’ll be in touch soon to arrange a discovery call.
   </div>
 
-  <!-- TOP DOCUMENT UTILITY / FACILITY BAR -->
-  <div class="bg-emeraldbrand-950 text-white border-b border-emeraldbrand-800 text-xs">
-    <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10 py-2 flex flex-wrap items-center justify-between gap-2">
-      <div class="flex flex-wrap items-center gap-x-4 gap-y-1 font-mono text-[11px] tracking-tight text-emeraldbrand-100">
-        <span class="inline-flex items-center gap-1.5 font-semibold text-white">
-          <span class="w-2 h-2 rounded-full bg-brass-400"></span>
-          SALSA APPROVED FACILITY
-        </span>
-        <span class="hidden sm:inline text-emeraldbrand-700">|</span>
-        <span class="hidden sm:inline">The Old Sawmill, Barrow Court Lane, Bristol, BS48 3RW</span>
-        <span class="hidden xl:inline text-emeraldbrand-700">|</span>
-        <span class="hidden xl:inline">CO. NO. 12313667</span>
+  <!-- Top Facility Accreditation & Contact Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span><span class="status-dot"></span><span class="utility-badge">SALSA Approved Facility</span></span>
+        <span class="utility-sep">|</span>
+        <span>The Old Sawmill, Barrow Court Lane, Bristol, BS48 3RW</span>
       </div>
-      <div class="flex items-center gap-4 font-mono text-[11px] whitespace-nowrap">
-        <a href="mailto:hello@lovelydevelopments.co.uk" class="text-emeraldbrand-100 hover:text-white transition-colors">
-          hello@lovelydevelopments.co.uk
-        </a>
-        <span class="text-emeraldbrand-700">|</span>
-        <a href="tel:+447542517135" class="text-white font-semibold hover:text-brass-400 transition-colors">
-          07542 517135
-        </a>
+      <div class="utility-right">
+        <a href="mailto:hello@lovelydevelopments.co.uk">hello@lovelydevelopments.co.uk</a>
+        <span class="utility-sep">|</span>
+        <a href="tel:+447542517135">07542 517135</a>
       </div>
     </div>
   </div>
 
-  <!-- OFFICIAL COMPANY MASTHEAD / SPACIOUS NAVIGATION -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b-2 border-emeraldbrand-900">
-    <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10">
-      <div class="flex items-center justify-between py-3.5 gap-6">
-        <!-- Left: LD Monogram Lockup (Never wraps) -->
-        <a href="#top" class="flex items-center gap-3.5 group focus:outline-none shrink-0">
-          <div class="w-11 h-11 rounded-md bg-emeraldbrand-900 border-2 border-brass-500 text-white font-display font-extrabold text-lg tracking-wider flex items-center justify-center shrink-0 group-hover:bg-emeraldbrand-800 transition-colors">
-            LD
-          </div>
-          <div class="whitespace-nowrap">
-            <div class="font-display font-extrabold text-sm sm:text-base tracking-wider uppercase text-emeraldbrand-900 leading-tight">
-              LOVELY DEVELOPMENTS LTD
-            </div>
-            <div class="hidden sm:block font-mono text-[10px] font-semibold tracking-wider uppercase text-emeraldbrand-700 mt-0.5">
-              DRINK DEVELOPMENT &middot; SHORT-RUN PRODUCTION &middot; TECHNICAL SUPPORT
-            </div>
+  <!-- Sticky Masthead Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <!-- Brand Monogram Lockup -->
+        <a href="#" class="brand-lockup" aria-label="Lovely Developments Ltd Home">
+          <div class="ld-monogram">LD</div>
+          <div class="brand-text-wrap">
+            <span class="brand-name">Lovely Developments Ltd</span>
+            <span class="brand-sub">Drink Development &middot; Short-Run Production &middot; Technical Support</span>
           </div>
         </a>
 
-        <!-- Center: Spacious Desktop Anchor Navigation -->
-        <nav class="hidden navbp:flex items-center gap-8 text-xs font-semibold uppercase tracking-wider text-slateink-600" aria-label="Primary Navigation">
-          <a href="#services" class="whitespace-nowrap hover:text-emeraldbrand-900 transition-colors py-1">Capabilities</a>
-          <a href="#fast-track" class="whitespace-nowrap hover:text-emeraldbrand-900 transition-colors py-1">Samples &amp; R&amp;D</a>
-          <a href="#clients" class="whitespace-nowrap hover:text-emeraldbrand-900 transition-colors py-1">Clients</a>
-          <a href="#drinks" class="whitespace-nowrap hover:text-emeraldbrand-900 transition-colors py-1">Drinks</a>
-          <a href="#workflow" class="whitespace-nowrap hover:text-emeraldbrand-900 transition-colors py-1">Workflow</a>
+        <!-- Spacious Desktop Navigation -->
+        <nav class="desktop-nav" aria-label="Primary Navigation">
+          <a href="#services">Capabilities</a>
+          <a href="#short-run-limits">Short-Run Limits &amp; Pricing</a>
+          <a href="#drinks">Drinks</a>
+          <a href="#workflow">Workflow</a>
         </nav>
 
-        <!-- Right: Primary CTA & Responsive Drawer Button -->
-        <div class="flex items-center gap-3 shrink-0">
-          <a href="#contact" class="whitespace-nowrap inline-flex items-center gap-2 bg-emeraldbrand-900 hover:bg-emeraldbrand-800 text-white text-xs sm:text-sm font-semibold px-4 sm:px-5 py-2.5 rounded-md border border-emeraldbrand-950 transition-colors shadow-sm">
-            <span>Book Discovery Call</span>
-            <svg class="w-4 h-4 text-brass-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+        <!-- Primary CTA & Mobile Drawer Toggle -->
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-primary">
+            <span>Arrange a Discovery Call</span>
+            <svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
           </a>
-          <button id="mobile-menu-btn" type="button" class="navbp:hidden p-2.5 rounded-md border border-slateink-300 text-slateink-800 hover:bg-slateink-100" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle Menu">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <button type="button" id="mobile-menu-btn" class="mobile-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle Menu">
+            <svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
             </svg>
           </button>
         </div>
       </div>
 
-      <!-- Mobile / Tablet Dropdown Drawer -->
-      <div id="mobile-menu" class="hidden navbp:hidden border-t border-slateink-200 py-3 space-y-1">
-        <a href="#services" class="block px-3 py-2.5 rounded-md text-sm font-semibold text-slateink-800 hover:bg-emeraldbrand-50 hover:text-emeraldbrand-900">01. Capabilities</a>
-        <a href="#fast-track" class="block px-3 py-2.5 rounded-md text-sm font-semibold text-slateink-800 hover:bg-emeraldbrand-50 hover:text-emeraldbrand-900">02. Samples &amp; Botanical R&amp;D</a>
-        <a href="#clients" class="block px-3 py-2.5 rounded-md text-sm font-semibold text-slateink-800 hover:bg-emeraldbrand-50 hover:text-emeraldbrand-900">03. Selected Client Showcase</a>
-        <a href="#drinks" class="block px-3 py-2.5 rounded-md text-sm font-semibold text-slateink-800 hover:bg-emeraldbrand-50 hover:text-emeraldbrand-900">04. Drinks We Develop</a>
-        <a href="#workflow" class="block px-3 py-2.5 rounded-md text-sm font-semibold text-slateink-800 hover:bg-emeraldbrand-50 hover:text-emeraldbrand-900">05. How Projects Work</a>
-        <a href="#contact" class="block px-3 py-2.5 rounded-md text-sm font-semibold text-emeraldbrand-900 bg-emeraldbrand-50">06. Arrange a Discovery Call</a>
+      <!-- Mobile / Tablet Dropdown Menu -->
+      <div id="mobile-menu" class="mobile-drawer">
+        <a href="#services">01. Capabilities</a>
+        <a href="#short-run-limits">02. Short-Run Limits &amp; Pricing</a>
+        <a href="#drinks">03. Drinks We Develop</a>
+        <a href="#workflow">04. How Projects Work</a>
+        <a href="#contact">05. Arrange a Discovery Call</a>
       </div>
     </div>
   </header>
 
-  <main id="top">
+  <main>
 
-    <!-- 1. HERO SECTION: SPLIT EDITORIAL + TECHNICAL CAPABILITY RECORD -->
-    <section class="tech-grid-bg border-b border-slateink-300 py-12 sm:py-16 lg:py-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
-
-          <!-- Left Column: Core Proposition -->
-          <div class="lg:col-span-7 space-y-6">
-            <div class="inline-flex flex-wrap items-center gap-2 bg-white border border-slateink-300 border-l-4 border-l-emeraldbrand-900 px-3.5 py-1.5 rounded-r-md">
-              <span class="font-mono text-xs font-bold uppercase tracking-wider text-emeraldbrand-800">
-                LOVELY DEVELOPMENTS LTD &bull; BRISTOL, UK
-              </span>
-              <span class="text-slateink-300">|</span>
-              <span class="font-mono text-xs font-semibold text-brass-600">
-                SALSA / HACCP CONTROLLED
-              </span>
-            </div>
-
-            <h1 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-[42px] text-slateink-900 leading-[1.14] tracking-tight">
-              Turning drink ideas into commercially viable products.
-            </h1>
-
-            <p class="text-base sm:text-lg text-slateink-600 leading-relaxed max-w-2xl">
-              Lovely Developments helps drinks brands create, refine, test and produce high-quality beverages, from first recipe work through to short-run canning, bottling, compliance and lab testing.
-            </p>
-
-            <!-- Dual Action Controls -->
-            <div class="flex flex-wrap items-center gap-3.5 pt-1">
-              <a href="#contact" class="inline-flex items-center justify-center gap-2.5 bg-emeraldbrand-900 hover:bg-emeraldbrand-800 text-white font-semibold text-sm sm:text-base px-6 py-3.5 rounded-md border border-emeraldbrand-950 transition-colors shadow-sm">
-                <span>Arrange a discovery call</span>
-                <svg class="w-4 h-4 text-brass-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                </svg>
-              </a>
-              <a href="#services" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-emeraldbrand-50 text-emeraldbrand-900 font-semibold text-sm sm:text-base px-6 py-3.5 rounded-md border border-slateink-300 hover:border-emeraldbrand-800 transition-colors">
-                <span>See what we can help with</span>
-              </a>
-            </div>
-
-            <!-- Inline Technical Highlights -->
-            <div class="pt-4 border-t border-slateink-300/80 grid grid-cols-2 sm:grid-cols-3 gap-4">
-              <div>
-                <div class="font-mono text-xs uppercase tracking-wider text-slateink-500">Industry Track Record</div>
-                <div class="font-display font-bold text-lg text-emeraldbrand-900 mt-0.5">17+ Years</div>
-                <div class="text-xs text-slateink-600">Commercial beverage R&amp;D</div>
-              </div>
-              <div>
-                <div class="font-mono text-xs uppercase tracking-wider text-slateink-500">Food Safety Standard</div>
-                <div class="font-display font-bold text-lg text-emeraldbrand-900 mt-0.5">SALSA Approved</div>
-                <div class="text-xs text-slateink-600">Full batch traceability</div>
-              </div>
-              <div class="col-span-2 sm:col-span-1">
-                <div class="font-mono text-xs uppercase tracking-wider text-slateink-500">Recognition</div>
-                <div class="font-display font-bold text-lg text-brass-600 mt-0.5">Great Taste</div>
-                <div class="text-xs text-slateink-600">Award-winning products</div>
-              </div>
-            </div>
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow-pill">
+            <span>LOVELY DEVELOPMENTS LTD &bull; BRISTOL, UK</span>
+            <span>|</span>
+            <span class="accent">SALSA / HACCP CONTROLLED</span>
           </div>
 
-          <!-- Right Column: Production & Quality Specification Card -->
-          <div class="lg:col-span-5">
-            <div class="bg-white border border-slateink-300 rounded-md spec-shadow overflow-hidden">
-              <div class="bg-emeraldbrand-900 text-white px-5 py-3.5 flex items-center justify-between border-b border-emeraldbrand-950">
-                <div>
-                  <div class="font-mono text-[10px] tracking-widest uppercase text-brass-400 font-semibold">
-                    FACILITY &amp; PRODUCTION SPECIFICATION
-                  </div>
-                  <div class="font-display font-bold text-sm tracking-wide uppercase mt-0.5">
-                    TECHNICAL CAPABILITY RECORD
-                  </div>
-                </div>
-                <span class="font-mono text-[11px] bg-emeraldbrand-950 border border-emeraldbrand-700 text-emeraldbrand-100 px-2.5 py-1 rounded">
-                  DOC-LD-2026
-                </span>
-              </div>
+          <h1 class="hero-title">
+            Turning drink ideas into commercially viable products.
+          </h1>
 
-              <div class="divide-y divide-slateink-200 text-xs sm:text-sm">
-                <div class="grid grid-cols-12 bg-slateink-50/70">
-                  <div class="col-span-5 px-4 py-2.5 font-semibold text-slateink-600 border-r border-slateink-200">
-                    Based Near Bristol
-                  </div>
-                  <div class="col-span-7 px-4 py-2.5 text-slateink-800">
-                    SALSA-approved facility supporting drink start-ups, established brands, agencies and companies needing fast, practical product development.
-                  </div>
-                </div>
-                <div class="grid grid-cols-12">
-                  <div class="col-span-5 px-4 py-2.5 font-semibold text-slateink-600 border-r border-slateink-200">
-                    Useful When You Need
-                  </div>
-                  <div class="col-span-7 px-4 py-2.5 text-slateink-800">
-                    Samples for buyers, event stock, retailer trials, recipe refinement, small launch runs or technical support before scaling up.
-                  </div>
-                </div>
-                <div class="grid grid-cols-12 bg-slateink-50/70">
-                  <div class="col-span-5 px-4 py-2.5 font-semibold text-slateink-600 border-r border-slateink-200">
-                    Packaging Formats
-                  </div>
-                  <div class="col-span-7 px-4 py-2.5 font-mono text-xs text-slateink-900">
-                    250ml–500ml cans &amp; glass bottles (still &amp; carbonated)
-                  </div>
-                </div>
-                <div class="grid grid-cols-12">
-                  <div class="col-span-5 px-4 py-2.5 font-semibold text-slateink-600 border-r border-slateink-200">
-                    Thermal &amp; QC Controls
-                  </div>
-                  <div class="col-span-7 px-4 py-2.5 font-mono text-xs text-slateink-800">
-                    Bulk &amp; in-can pasteurisation, CO&#8322; volume, pH, &deg;Bx &amp; PU verification
-                  </div>
-                </div>
-                <div class="grid grid-cols-12 bg-slateink-50/70">
-                  <div class="col-span-5 px-4 py-2.5 font-semibold text-slateink-600 border-r border-slateink-200">
-                    Site Location
-                  </div>
-                  <div class="col-span-7 px-4 py-2.5 font-mono text-xs text-slateink-800">
-                    The Old Sawmill, Barrow Court Lane, Bristol, BS48 3RW
-                  </div>
-                </div>
-              </div>
+          <p class="hero-lead">
+            Lovely Developments helps drinks brands create, refine, test and produce high-quality beverages, from first recipe work through to short-run canning, bottling, compliance and lab testing.
+          </p>
 
-              <div class="bg-emeraldbrand-50 border-t border-slateink-200 px-4 py-3 flex items-center justify-between gap-2">
-                <span class="font-mono text-[11px] text-emeraldbrand-900 font-medium">
-                  SALSA &amp; HACCP Batch Conformity Controlled
-                </span>
-                <a href="#contact" class="font-mono text-[11px] font-bold uppercase text-brass-600 hover:text-emeraldbrand-900 underline underline-offset-2 whitespace-nowrap">
-                  Enquire &rarr;
-                </a>
-              </div>
-            </div>
+          <div class="hero-cta-row">
+            <a href="#contact" class="btn btn-primary">
+              <span>Arrange a Discovery Call</span>
+              <svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+            <a href="#short-run-limits" class="btn btn-outline">
+              <span>Short-Run Limits &amp; Guide Pricing</span>
+            </a>
           </div>
+        </div>
 
+        <!-- Technical Capability Record Table -->
+        <aside class="spec-card" aria-label="Technical Capability Record">
+          <div class="spec-card-header">
+            <div>
+              <div class="spec-card-kicker">Facility &amp; Production Specification</div>
+              <div class="spec-card-title">Technical Capability Record</div>
+            </div>
+            <span class="doc-ref-badge">DOC-LD-2026</span>
+          </div>
+          <table class="spec-table">
+            <tbody>
+              <tr>
+                <th scope="row">Facility Location</th>
+                <td>Near Bristol (<span class="mono">BS48 3RW</span>)</td>
+              </tr>
+              <tr>
+                <th scope="row">Accreditation</th>
+                <td><strong>SALSA Approved</strong> &amp; HACCP Controlled</td>
+              </tr>
+              <tr>
+                <th scope="row">Batch Scale</th>
+                <td><span class="mono">100 L &ndash; 500 L</span> Pilot &amp; Trial Runs</td>
+              </tr>
+              <tr>
+                <th scope="row">Formats</th>
+                <td>250ml / 330ml Cans &amp; Glass/PET Bottles</td>
+              </tr>
+              <tr>
+                <th scope="row">Ideal For</th>
+                <td>Buyer samples, event stock, retailer trials &amp; small launch runs</td>
+              </tr>
+            </tbody>
+          </table>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3 CORE PILLARS -->
+    <section class="section-compact bg-white">
+      <div class="container grid-3">
+        <div class="card card-top-emerald">
+          <div class="card-code">PILLAR 01 // TRACK RECORD</div>
+          <h3>Award-winning experience</h3>
+          <p>
+            Over 17 years in the drinks industry, with experience developing and producing Great Taste award-winning products.
+          </p>
+        </div>
+
+        <div class="card card-top-brass">
+          <div class="card-code">PILLAR 02 // COMMERCIAL VIABILITY</div>
+          <h3>Commercially focused</h3>
+          <p>
+            We develop recipes with production, ingredient supply, cost, shelf life, stability and packaging format in mind.
+          </p>
+        </div>
+
+        <div class="card card-top-emerald">
+          <div class="card-code">PILLAR 03 // MODULAR SUPPORT</div>
+          <h3>Flexible support</h3>
+          <p>
+            We can help with one stage of a project or support the whole journey from concept to finished product.
+          </p>
         </div>
       </div>
     </section>
 
-    <!-- 2. THREE CORE VALUE PILLARS -->
-    <section class="bg-white border-b border-slateink-300 py-10 sm:py-12">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div class="border border-slateink-300 border-t-4 border-t-brass-500 rounded-md p-6 bg-slateink-50/50">
-            <div class="font-mono text-xs font-bold text-brass-600 uppercase tracking-wider mb-1.5">
-              PILLAR 01 // TRACK RECORD
-            </div>
-            <h2 class="font-display font-bold text-lg text-slateink-900 mb-2">
-              Award-winning experience
-            </h2>
-            <p class="text-sm text-slateink-600 leading-relaxed">
-              Over 17 years in the drinks industry, with experience developing and producing Great Taste award-winning products.
-            </p>
-          </div>
-
-          <div class="border border-slateink-300 border-t-4 border-t-emeraldbrand-900 rounded-md p-6 bg-slateink-50/50">
-            <div class="font-mono text-xs font-bold text-emeraldbrand-800 uppercase tracking-wider mb-1.5">
-              PILLAR 02 // COMMERCIAL VIABILITY
-            </div>
-            <h2 class="font-display font-bold text-lg text-slateink-900 mb-2">
-              Commercially focused
-            </h2>
-            <p class="text-sm text-slateink-600 leading-relaxed">
-              We develop recipes with production, ingredient supply, cost, shelf life, stability and packaging format in mind.
-            </p>
-          </div>
-
-          <div class="border border-slateink-300 border-t-4 border-t-emeraldbrand-700 rounded-md p-6 bg-slateink-50/50">
-            <div class="font-mono text-xs font-bold text-emeraldbrand-800 uppercase tracking-wider mb-1.5">
-              PILLAR 03 // FLEXIBLE ENGAGEMENT
-            </div>
-            <h2 class="font-display font-bold text-lg text-slateink-900 mb-2">
-              Flexible support
-            </h2>
-            <p class="text-sm text-slateink-600 leading-relaxed">
-              We can help with one stage of a project or support the whole journey from concept to finished product.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. CORE CAPABILITIES GRID ('WHAT WE CAN HELP WITH') -->
-    <section id="services" class="py-14 sm:py-18 border-b border-slateink-300 bg-slateink-50">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col md:flex-row md:items-end justify-between pb-4 border-b-2 border-emeraldbrand-900 mb-8 gap-4">
+    <!-- SECTION 01: CAPABILITIES ('WHAT WE CAN HELP WITH') -->
+    <section id="services" class="section bg-tint">
+      <div class="container">
+        <div class="section-header">
           <div>
-            <div class="font-mono text-xs font-bold uppercase tracking-widest text-emeraldbrand-700">
-              SECTION 01 // TECHNICAL &amp; MANUFACTURING SERVICES
-            </div>
-            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slateink-900 mt-1">
-              What we can help with
-            </h2>
+            <div class="section-kicker">SECTION 01 // TECHNICAL &amp; PRODUCTION CAPABILITIES</div>
+            <h2 class="section-title">What we can help with</h2>
           </div>
-          <p class="text-sm text-slateink-600 max-w-md">
+          <p class="section-desc">
             Whether you already have a recipe or only an early idea, we can help turn it into a drink that tastes good, can be made reliably and is realistic to produce.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-code">CAP-01 // FORMULATION</div>
+            <h3>Recipe development</h3>
+            <ul class="check-list">
+              <li>New drink recipes from scratch</li>
+              <li>Flavour, sweetness, acidity and mouthfeel balancing</li>
+              <li>Low-sugar and sugar-free development</li>
+              <li>Functional, botanical and premium soft drinks</li>
+            </ul>
+          </div>
 
-          <!-- 01 / Recipe development -->
-          <article class="bg-white border border-slateink-300 rounded-md overflow-hidden flex flex-col justify-between spec-shadow">
-            <div>
-              <div class="bg-emeraldbrand-900 text-white px-5 py-3 flex items-center justify-between">
-                <span class="font-mono text-xs font-bold tracking-wider text-brass-400">01 / FORMULATION</span>
-                <span class="font-mono text-[11px] text-emeraldbrand-100">R&amp;D LAB</span>
-              </div>
-              <div class="p-5">
-                <h3 class="font-display font-bold text-lg text-slateink-900 mb-3">
-                  Recipe development
-                </h3>
-                <ul class="space-y-2.5 text-sm text-slateink-800 border-t border-slateink-200 pt-3.5">
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>New drink recipes from scratch</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Flavour, sweetness, acidity and mouthfeel balancing</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Low-sugar and sugar-free development</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Functional, botanical and premium soft drinks</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-            <div class="bg-slateink-50 border-t border-slateink-200 px-5 py-2.5 font-mono text-[11px] text-slateink-500">
-              Output: Bench prototypes &amp; scalable master recipe
-            </div>
-          </article>
+          <div class="card">
+            <div class="card-code">CAP-02 // SCALE-UP</div>
+            <h3>Recipe refinement</h3>
+            <ul class="check-list">
+              <li>Convert kitchen recipes into commercial recipes</li>
+              <li>Simplify recipes for production</li>
+              <li>Improve consistency, stability and shelf life</li>
+              <li>Adapt recipes for cans, bottles or larger runs</li>
+            </ul>
+          </div>
 
-          <!-- 02 / Recipe refinement -->
-          <article class="bg-white border border-slateink-300 rounded-md overflow-hidden flex flex-col justify-between spec-shadow">
-            <div>
-              <div class="bg-emeraldbrand-900 text-white px-5 py-3 flex items-center justify-between">
-                <span class="font-mono text-xs font-bold tracking-wider text-brass-400">02 / OPTIMISATION</span>
-                <span class="font-mono text-[11px] text-emeraldbrand-100">SCALE-UP</span>
-              </div>
-              <div class="p-5">
-                <h3 class="font-display font-bold text-lg text-slateink-900 mb-3">
-                  Recipe refinement
-                </h3>
-                <ul class="space-y-2.5 text-sm text-slateink-800 border-t border-slateink-200 pt-3.5">
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Convert kitchen recipes into commercial recipes</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Simplify recipes for production</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Improve consistency, stability and shelf life</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Adapt recipes for cans, bottles or larger runs</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-            <div class="bg-slateink-50 border-t border-slateink-200 px-5 py-2.5 font-mono text-[11px] text-slateink-500">
-              Output: Standardised commercial batch specification
-            </div>
-          </article>
+          <div class="card">
+            <div class="card-code">CAP-03 // SUPPLY CHAIN</div>
+            <h3>Ingredient sourcing</h3>
+            <ul class="check-list">
+              <li>Juices, concentrates, extracts and flavours</li>
+              <li>Natural colours and sweeteners</li>
+              <li>Botanicals, hydrosols and distillates</li>
+              <li>Supplier documents, specifications and allergens</li>
+            </ul>
+          </div>
 
-          <!-- 03 / Ingredient sourcing -->
-          <article class="bg-white border border-slateink-300 rounded-md overflow-hidden flex flex-col justify-between spec-shadow">
-            <div>
-              <div class="bg-emeraldbrand-900 text-white px-5 py-3 flex items-center justify-between">
-                <span class="font-mono text-xs font-bold tracking-wider text-brass-400">03 / SUPPLY CHAIN</span>
-                <span class="font-mono text-[11px] text-emeraldbrand-100">RAW MATERIALS</span>
-              </div>
-              <div class="p-5">
-                <h3 class="font-display font-bold text-lg text-slateink-900 mb-3">
-                  Ingredient sourcing
-                </h3>
-                <ul class="space-y-2.5 text-sm text-slateink-800 border-t border-slateink-200 pt-3.5">
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Juices, concentrates, extracts and flavours</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Natural colours and sweeteners</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Botanicals, hydrosols and distillates</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Supplier documents, specifications and allergens</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-            <div class="bg-slateink-50 border-t border-slateink-200 px-5 py-2.5 font-mono text-[11px] text-slateink-500">
-              Output: Approved supplier &amp; allergen matrix
-            </div>
-          </article>
+          <div class="card">
+            <div class="card-code">CAP-04 // PILOT RUNS</div>
+            <h3>Short-run production</h3>
+            <ul class="check-list">
+              <li>Canning in a range of sizes</li>
+              <li>Bottling in different formats</li>
+              <li>Still and carbonated drinks</li>
+              <li>Small launch runs, trials and development batches</li>
+            </ul>
+          </div>
 
-          <!-- 04 / Short-run production -->
-          <article class="bg-white border border-slateink-300 rounded-md overflow-hidden flex flex-col justify-between spec-shadow">
-            <div>
-              <div class="bg-emeraldbrand-900 text-white px-5 py-3 flex items-center justify-between">
-                <span class="font-mono text-xs font-bold tracking-wider text-brass-400">04 / MANUFACTURING</span>
-                <span class="font-mono text-[11px] text-emeraldbrand-100">SALSA SITE</span>
-              </div>
-              <div class="p-5">
-                <h3 class="font-display font-bold text-lg text-slateink-900 mb-3">
-                  Short-run production
-                </h3>
-                <ul class="space-y-2.5 text-sm text-slateink-800 border-t border-slateink-200 pt-3.5">
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Canning in a range of sizes</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Bottling in different formats</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Still and carbonated drinks</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Small launch runs, trials and development batches</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-            <div class="bg-slateink-50 border-t border-slateink-200 px-5 py-2.5 font-mono text-[11px] text-slateink-500">
-              Output: Packed finished stock + Batch Conformity Report
-            </div>
-          </article>
+          <div class="card">
+            <div class="card-code">CAP-05 // REGULATORY</div>
+            <h3>Compliance support</h3>
+            <ul class="check-list">
+              <li>Ingredient declarations and allergens</li>
+              <li>Label information and nutrition guidance</li>
+              <li>pH, preservation and shelf-life considerations</li>
+              <li>Technical data sheets and production notes</li>
+            </ul>
+          </div>
 
-          <!-- 05 / Compliance support -->
-          <article class="bg-white border border-slateink-300 rounded-md overflow-hidden flex flex-col justify-between spec-shadow">
-            <div>
-              <div class="bg-emeraldbrand-900 text-white px-5 py-3 flex items-center justify-between">
-                <span class="font-mono text-xs font-bold tracking-wider text-brass-400">05 / REGULATORY</span>
-                <span class="font-mono text-[11px] text-emeraldbrand-100">UK COMPLIANCE</span>
-              </div>
-              <div class="p-5">
-                <h3 class="font-display font-bold text-lg text-slateink-900 mb-3">
-                  Compliance support
-                </h3>
-                <ul class="space-y-2.5 text-sm text-slateink-800 border-t border-slateink-200 pt-3.5">
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Ingredient declarations and allergens</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Label information and nutrition guidance</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>pH, preservation and shelf-life considerations</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Technical data sheets and production notes</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-            <div class="bg-slateink-50 border-t border-slateink-200 px-5 py-2.5 font-mono text-[11px] text-slateink-500">
-              Output: Technical Data Sheets &amp; label compliance notes
-            </div>
-          </article>
-
-          <!-- 06 / Lab testing -->
-          <article class="bg-white border border-slateink-300 rounded-md overflow-hidden flex flex-col justify-between spec-shadow">
-            <div>
-              <div class="bg-emeraldbrand-900 text-white px-5 py-3 flex items-center justify-between">
-                <span class="font-mono text-xs font-bold tracking-wider text-brass-400">06 / ANALYTICAL</span>
-                <span class="font-mono text-[11px] text-emeraldbrand-100">UKAS LABS</span>
-              </div>
-              <div class="p-5">
-                <h3 class="font-display font-bold text-lg text-slateink-900 mb-3">
-                  Lab testing
-                </h3>
-                <ul class="space-y-2.5 text-sm text-slateink-800 border-t border-slateink-200 pt-3.5">
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Microbiological testing coordination</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Shelf-life and stability testing</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Testing through UKAS-accredited laboratories</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Results to support safety and product confidence</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-            <div class="bg-slateink-50 border-t border-slateink-200 px-5 py-2.5 font-mono text-[11px] text-slateink-500">
-              Output: Accredited UKAS certificates &amp; stability data
-            </div>
-          </article>
-
+          <div class="card">
+            <div class="card-code">CAP-06 // QUALITY ASSURANCE</div>
+            <h3>Lab testing</h3>
+            <ul class="check-list">
+              <li>Microbiological testing coordination</li>
+              <li>Shelf-life and stability testing</li>
+              <li>Testing through UKAS-accredited laboratories</li>
+              <li>Results to support safety and product confidence</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 4. QUICK-TURNAROUND SAMPLES BANNER ('NEED SAMPLES QUICKLY?') -->
-    <section id="fast-track" class="py-12 sm:py-16 bg-white border-b border-slateink-300">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="bg-emeraldbrand-950 text-white rounded-md border-2 border-emeraldbrand-900 overflow-hidden spec-shadow">
-          <div class="bg-emeraldbrand-900 px-6 py-3 border-b border-emeraldbrand-800 flex flex-wrap items-center justify-between gap-2">
-            <span class="font-mono text-xs font-bold uppercase tracking-widest text-brass-400">
-              FAST-TRACK SHORT RUNS
-            </span>
-            <span class="font-mono text-xs text-emeraldbrand-100">
-              EVENTS &middot; TRADE SHOWS &middot; BUYER MEETINGS &middot; INVESTORS
-            </span>
+    <!-- SECTION 02: SHORT-RUN SCOPE, LIMITATIONS & GUIDE PRICING -->
+    <section id="short-run-limits" class="section bg-white">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">SECTION 02 // PILOT BATCH PARAMETERS &amp; ECONOMICS</div>
+            <h2 class="section-title">Short-run scope, limitations &amp; guide pricing</h2>
+          </div>
+          <p class="section-desc">
+            We are a specialist development and pilot production facility rather than a high-volume contract packer—so our lines, batch sizes, and pricing are structured around small trial runs.
+          </p>
+        </div>
+
+        <div class="split-7-5">
+          <!-- Left Panel: Pilot Canning & Bottling Parameters & Limitations -->
+          <div class="panel-box">
+            <div class="panel-header-dark">
+              <div>
+                <div class="spec-card-kicker">Operational Boundaries</div>
+                <div class="spec-card-title">Pilot Canning &amp; Bottling Parameters &amp; Limitations</div>
+              </div>
+              <span class="panel-tag panel-tag-dark">PILOT SCALE</span>
+            </div>
+
+            <table class="data-table">
+              <tbody>
+                <tr>
+                  <th scope="row">Practical Batch Scale</th>
+                  <td>
+                    <span class="mono" style="font-weight:700; color:var(--emerald-900);">100 &ndash; 1,500 units</span> per run (approx. <span class="mono">100 L &ndash; 500 L</span>). Built for trials, samples, and initial launch stock rather than high-speed contract runs.
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Can Formats</th>
+                  <td>
+                    <strong>250ml slimline</strong> &amp; <strong>330ml standard/sleek</strong> aluminium cans fitted with compatible ends.
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Bottle Formats</th>
+                  <td>
+                    <strong>Glass &amp; PET bottles</strong> fitted with ROPP / MCA screw closures.
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Labelling Limitation</th>
+                  <td>
+                    <strong>Wrap-around labels only.</strong> We do not apply separate front/back + neck label sets or run direct-printed cans.
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Thermal &amp; Filling Scope</th>
+                  <td>
+                    Still &amp; carbonated drinks; <strong>pre-fill bulk pasteurisation and in-can pasteurisation up to ~65&deg;C</strong>. No continuous tunnel pasteurisation, UHT, or aseptic filling.
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Co-Packer Handover</th>
+                  <td>
+                    Designed for buyer samples, investor tastings, events &amp; initial market trials before scaling to a contract packer for <strong>10,000+ unit runs</strong>.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
           </div>
 
-          <div class="p-6 sm:p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div class="lg:col-span-8 space-y-4">
-              <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white">
-                Need samples quickly?
-              </h2>
-              <p class="text-sm sm:text-base text-emeraldbrand-100 leading-relaxed">
+          <!-- Right Panel: Indicative Short-Run Canning Guide -->
+          <div class="panel-box panel-box-brass">
+            <div class="panel-header-light">
+              <div>
+                <div class="card-code" style="margin-bottom:2px;">Indicative Pilot Rates</div>
+                <div style="font-weight:800; font-size:16px; color:var(--slate-900);">Indicative Short-Run Canning Guide</div>
+              </div>
+              <span class="panel-tag panel-tag-brass">EX. VAT</span>
+            </div>
+
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Batch Volume</th>
+                  <th scope="col" class="text-right">Approx. Rate</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>100 &ndash; 500 cans</strong></td>
+                  <td class="text-right">
+                    <span class="rate-figure">~&pound;1.50 per can</span>
+                    <span class="rate-sub">inc. cans &amp; lids (ex. VAT)</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>500 &ndash; 1,000 cans</strong></td>
+                  <td class="text-right">
+                    <span class="rate-figure">~&pound;1.00 per can</span>
+                    <span class="rate-sub">inc. cans &amp; lids (ex. VAT)</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>1,000+ cans</strong></td>
+                  <td class="text-right">
+                    <span class="rate-figure">~&pound;0.85 per can</span>
+                    <span class="rate-sub">inc. cans &amp; lids (ex. VAT)</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+
+            <div class="pricing-footnote">
+              <div class="pricing-highlight-line">&#10003; Includes standard cans and lids (ex. VAT)</div>
+              <p>
+                <strong>Approximate guide pricing only</strong> &mdash; final quotes depend on recipe complexity, mixing/blending requirements, carbonation, pasteurisation regime, and labelling format.
+              </p>
+              <p>
+                Small runs carry fixed wash-down, set-up, and thermal processing overheads rather than high-volume contract packer unit rates. Ingredients, labels, outer cases, and recipe development are quoted separately.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick-Turnaround Sample Runs Banner -->
+        <div class="samples-banner">
+          <div class="samples-banner-bar">
+            <span style="color:var(--brass-400);">NEED SAMPLES QUICKLY? // FAST-TRACK PILOT RUNS</span>
+            <span>EVENTS &bull; TRADE SHOWS &bull; BUYER MEETINGS &bull; INVESTORS</span>
+          </div>
+          <div class="samples-banner-body">
+            <div>
+              <h3>Need samples quickly?</h3>
+              <p>
                 We can often offer a quick turnaround on short production runs for brands needing samples for events, trade shows, buyer meetings, investor presentations or retailer discussions.
               </p>
-              <p class="text-sm sm:text-base text-emeraldbrand-100/90 leading-relaxed">
+              <p>
                 This allows you to present a finished, professional product without committing to a large production run too early. Timelines depend on the recipe, packaging, ingredients and testing requirements, but we are used to helping clients move quickly when there is a clear deadline.
               </p>
             </div>
-
-            <div class="lg:col-span-4 bg-emeraldbrand-900/80 border border-emeraldbrand-700 rounded-md p-5 space-y-4">
-              <div class="font-mono text-xs font-bold uppercase tracking-wider text-brass-400">
-                IDEAL FOR PRE-LAUNCH MILESTONES
-              </div>
-              <ul class="space-y-2 text-xs sm:text-sm text-emeraldbrand-50">
-                <li class="flex items-center gap-2">
-                  <span class="text-brass-400 font-bold">&#10003;</span>
-                  <span>Trade shows &amp; sampling events</span>
-                </li>
-                <li class="flex items-center gap-2">
-                  <span class="text-brass-400 font-bold">&#10003;</span>
-                  <span>Retail &amp; hospitality buyer pitches</span>
-                </li>
-                <li class="flex items-center gap-2">
-                  <span class="text-brass-400 font-bold">&#10003;</span>
-                  <span>Investor decks &amp; market validation</span>
-                </li>
-              </ul>
-              <a href="#contact" data-preset="Need samples or a short run" class="preset-trigger w-full inline-flex items-center justify-center gap-2 bg-white hover:bg-brass-100 text-emeraldbrand-950 font-semibold text-xs sm:text-sm px-4 py-3 rounded transition-colors">
-                <span>Request a sample run</span>
+            <div class="samples-banner-cta">
+              <a href="#contact" class="btn btn-brass preset-trigger" data-preset="Need samples or a short run">
+                <span>Request a pilot run quote</span>
                 <span>&rarr;</span>
               </a>
             </div>
@@ -673,326 +1610,65 @@
       </div>
     </section>
 
-    <!-- 5. SELECTED CLIENT SHOWCASE (TECHNICAL PORTFOLIO DIRECTORY) -->
-    <section id="clients" class="py-14 sm:py-18 bg-slateink-50 border-b border-slateink-300">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col md:flex-row md:items-end justify-between pb-4 border-b-2 border-emeraldbrand-900 mb-6 gap-4">
+    <!-- SECTION 03: DRINKS & BOTANICAL R&D -->
+    <section id="drinks" class="section bg-tint">
+      <div class="container">
+        <div class="section-header">
           <div>
-            <div class="font-mono text-xs font-bold uppercase tracking-widest text-emeraldbrand-700">
-              SECTION 02 // VERIFIED BRAND PARTNERSHIPS
-            </div>
-            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slateink-900 mt-1">
-              Selected client showcase
-            </h2>
+            <div class="section-kicker">SECTION 03 // BEVERAGE FORMATS &amp; BOTANICAL R&amp;D</div>
+            <h2 class="section-title">Drinks we can help develop</h2>
           </div>
-
-          <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter client showcase by category">
-            <button type="button" data-filter="all" class="client-filter-btn px-3 py-1.5 rounded font-mono text-xs font-semibold bg-emeraldbrand-900 text-white border border-emeraldbrand-900 transition-colors">
-              All Brands (8)
-            </button>
-            <button type="button" data-filter="spirits" class="client-filter-btn px-3 py-1.5 rounded font-mono text-xs font-semibold bg-white text-slateink-700 border border-slateink-300 hover:border-emeraldbrand-800 transition-colors">
-              Spirits &amp; 0.0%
-            </button>
-            <button type="button" data-filter="sparkling" class="client-filter-btn px-3 py-1.5 rounded font-mono text-xs font-semibold bg-white text-slateink-700 border border-slateink-300 hover:border-emeraldbrand-800 transition-colors">
-              Sparkling &amp; Botanical
-            </button>
-            <button type="button" data-filter="functional" class="client-filter-btn px-3 py-1.5 rounded font-mono text-xs font-semibold bg-white text-slateink-700 border border-slateink-300 hover:border-emeraldbrand-800 transition-colors">
-              Functional &amp; Tea
-            </button>
-          </div>
+          <p class="section-desc">
+            We work across a wide range of soft drinks, functional drinks, mixers and RTDs.
+          </p>
         </div>
 
-        <p class="text-sm sm:text-base text-slateink-600 mb-6 max-w-3xl">
-          We partner with ambitious founders and established UK producers across recipe formulation, thermal pasteurisation, compliance, and short-run canning. Below is a selection of brands we have worked with:
-        </p>
-
-        <div class="bg-white border border-slateink-300 rounded-md overflow-hidden spec-shadow">
-          <div class="overflow-x-auto">
-            <table class="w-full text-left border-collapse">
-              <thead>
-                <tr class="bg-emeraldbrand-900 text-white font-mono text-xs uppercase tracking-wider">
-                  <th scope="col" class="py-3.5 px-5 border-r border-emeraldbrand-800 w-16">Ref</th>
-                  <th scope="col" class="py-3.5 px-5 border-r border-emeraldbrand-800">Brand</th>
-                  <th scope="col" class="py-3.5 px-5 border-r border-emeraldbrand-800">Beverage Category &amp; Profile</th>
-                  <th scope="col" class="py-3.5 px-5 border-r border-emeraldbrand-800 hidden sm:table-cell">Segment</th>
-                  <th scope="col" class="py-3.5 px-5">Official Website</th>
-                </tr>
-              </thead>
-              <tbody id="client-table-body" class="divide-y divide-slateink-200 text-sm">
-                <tr data-segment="spirits" class="hover:bg-emeraldbrand-50/60 transition-colors">
-                  <td class="py-3.5 px-5 font-mono text-xs text-slateink-500 border-r border-slateink-200">CL-01</td>
-                  <td class="py-3.5 px-5 font-display font-bold text-emeraldbrand-900 border-r border-slateink-200">STILL SISTERS</td>
-                  <td class="py-3.5 px-5 text-slateink-700 border-r border-slateink-200">Handcrafted Somerset &amp; Wiltshire botanical gins and rums</td>
-                  <td class="py-3.5 px-5 border-r border-slateink-200 hidden sm:table-cell">
-                    <span class="inline-block font-mono text-[11px] bg-slateink-100 text-slateink-700 px-2 py-0.5 rounded border border-slateink-200">Craft Spirits</span>
-                  </td>
-                  <td class="py-3.5 px-5 font-mono text-xs font-semibold">
-                    <a href="https://www.stillsisters.co.uk/" target="_blank" rel="noopener noreferrer" class="text-emeraldbrand-800 hover:text-brass-600 inline-flex items-center gap-1 underline underline-offset-2">
-                      <span>stillsisters.co.uk</span>
-                      <span aria-hidden="true">&#8599;</span>
-                    </a>
-                  </td>
-                </tr>
-
-                <tr data-segment="spirits" class="bg-slateink-50/60 hover:bg-emeraldbrand-50/60 transition-colors">
-                  <td class="py-3.5 px-5 font-mono text-xs text-slateink-500 border-r border-slateink-200">CL-02</td>
-                  <td class="py-3.5 px-5 font-display font-bold text-emeraldbrand-900 border-r border-slateink-200">BRISTOL DRY GIN</td>
-                  <td class="py-3.5 px-5 text-slateink-700 border-r border-slateink-200">Small-batch Bristol spirits including gin, vodka, and rum</td>
-                  <td class="py-3.5 px-5 border-r border-slateink-200 hidden sm:table-cell">
-                    <span class="inline-block font-mono text-[11px] bg-slateink-100 text-slateink-700 px-2 py-0.5 rounded border border-slateink-200">Craft Spirits</span>
-                  </td>
-                  <td class="py-3.5 px-5 font-mono text-xs font-semibold">
-                    <a href="https://bristoldrygin.com/" target="_blank" rel="noopener noreferrer" class="text-emeraldbrand-800 hover:text-brass-600 inline-flex items-center gap-1 underline underline-offset-2">
-                      <span>bristoldrygin.com</span>
-                      <span aria-hidden="true">&#8599;</span>
-                    </a>
-                  </td>
-                </tr>
-
-                <tr data-segment="sparkling" class="hover:bg-emeraldbrand-50/60 transition-colors">
-                  <td class="py-3.5 px-5 font-mono text-xs text-slateink-500 border-r border-slateink-200">CL-03</td>
-                  <td class="py-3.5 px-5 font-display font-bold text-emeraldbrand-900 border-r border-slateink-200">LIBEAU</td>
-                  <td class="py-3.5 px-5 text-slateink-700 border-r border-slateink-200">Botanical sparkling soft drinks crafted for adult palates</td>
-                  <td class="py-3.5 px-5 border-r border-slateink-200 hidden sm:table-cell">
-                    <span class="inline-block font-mono text-[11px] bg-emeraldbrand-50 text-emeraldbrand-900 px-2 py-0.5 rounded border border-emeraldbrand-100">Botanical Sparkling</span>
-                  </td>
-                  <td class="py-3.5 px-5 font-mono text-xs font-semibold">
-                    <a href="https://libeaudrinks.com/" target="_blank" rel="noopener noreferrer" class="text-emeraldbrand-800 hover:text-brass-600 inline-flex items-center gap-1 underline underline-offset-2">
-                      <span>libeaudrinks.com</span>
-                      <span aria-hidden="true">&#8599;</span>
-                    </a>
-                  </td>
-                </tr>
-
-                <tr data-segment="functional" class="bg-slateink-50/60 hover:bg-emeraldbrand-50/60 transition-colors">
-                  <td class="py-3.5 px-5 font-mono text-xs text-slateink-500 border-r border-slateink-200">CL-04</td>
-                  <td class="py-3.5 px-5 font-display font-bold text-emeraldbrand-900 border-r border-slateink-200">TRIBO DRINKS</td>
-                  <td class="py-3.5 px-5 text-slateink-700 border-r border-slateink-200">Sparkling yerba mate iced tea, brewed in Bristol</td>
-                  <td class="py-3.5 px-5 border-r border-slateink-200 hidden sm:table-cell">
-                    <span class="inline-block font-mono text-[11px] bg-brass-100 text-brass-600 px-2 py-0.5 rounded border border-brass-400/30">Iced Tea / Mate</span>
-                  </td>
-                  <td class="py-3.5 px-5 font-mono text-xs font-semibold">
-                    <a href="https://tribodrinks.com/" target="_blank" rel="noopener noreferrer" class="text-emeraldbrand-800 hover:text-brass-600 inline-flex items-center gap-1 underline underline-offset-2">
-                      <span>tribodrinks.com</span>
-                      <span aria-hidden="true">&#8599;</span>
-                    </a>
-                  </td>
-                </tr>
-
-                <tr data-segment="spirits functional" class="hover:bg-emeraldbrand-50/60 transition-colors">
-                  <td class="py-3.5 px-5 font-mono text-xs text-slateink-500 border-r border-slateink-200">CL-05</td>
-                  <td class="py-3.5 px-5 font-display font-bold text-emeraldbrand-900 border-r border-slateink-200">NAZCAL</td>
-                  <td class="py-3.5 px-5 text-slateink-700 border-r border-slateink-200">0.0% ABV plant- and mineral-based functional spirits</td>
-                  <td class="py-3.5 px-5 border-r border-slateink-200 hidden sm:table-cell">
-                    <span class="inline-block font-mono text-[11px] bg-emeraldbrand-50 text-emeraldbrand-900 px-2 py-0.5 rounded border border-emeraldbrand-100">0.0% Functional</span>
-                  </td>
-                  <td class="py-3.5 px-5 font-mono text-xs font-semibold">
-                    <a href="https://nazcal.co.uk/" target="_blank" rel="noopener noreferrer" class="text-emeraldbrand-800 hover:text-brass-600 inline-flex items-center gap-1 underline underline-offset-2">
-                      <span>nazcal.co.uk</span>
-                      <span aria-hidden="true">&#8599;</span>
-                    </a>
-                  </td>
-                </tr>
-
-                <tr data-segment="sparkling" class="bg-slateink-50/60 hover:bg-emeraldbrand-50/60 transition-colors">
-                  <td class="py-3.5 px-5 font-mono text-xs text-slateink-500 border-r border-slateink-200">CL-06</td>
-                  <td class="py-3.5 px-5 border-r border-slateink-200">
-                    <div class="font-display font-bold text-emeraldbrand-900">COCO AMORE</div>
-                    <div class="text-xs text-slateink-500 font-medium">(Babao Cacao)</div>
-                  </td>
-                  <td class="py-3.5 px-5 text-slateink-700 border-r border-slateink-200">Upcycled cacaofruit water and cacaohusk sparkling seltzers</td>
-                  <td class="py-3.5 px-5 border-r border-slateink-200 hidden sm:table-cell">
-                    <span class="inline-block font-mono text-[11px] bg-emeraldbrand-50 text-emeraldbrand-900 px-2 py-0.5 rounded border border-emeraldbrand-100">Upcycled Sparkling</span>
-                  </td>
-                  <td class="py-3.5 px-5 font-mono text-xs font-semibold space-y-1">
-                    <div>
-                      <a href="https://www.babaocacao.com/" target="_blank" rel="noopener noreferrer" class="text-emeraldbrand-800 hover:text-brass-600 inline-flex items-center gap-1 underline underline-offset-2">
-                        <span>babaocacao.com</span>
-                        <span aria-hidden="true">&#8599;</span>
-                      </a>
-                    </div>
-                    <div>
-                      <a href="https://cocoa-amore.co.uk/" target="_blank" rel="noopener noreferrer" class="text-slateink-600 hover:text-emeraldbrand-900 inline-flex items-center gap-1 underline underline-offset-2 font-normal">
-                        <span>cocoa-amore.co.uk</span>
-                        <span aria-hidden="true">&#8599;</span>
-                      </a>
-                    </div>
-                  </td>
-                </tr>
-
-                <tr data-segment="sparkling" class="hover:bg-emeraldbrand-50/60 transition-colors">
-                  <td class="py-3.5 px-5 font-mono text-xs text-slateink-500 border-r border-slateink-200">CL-07</td>
-                  <td class="py-3.5 px-5 font-display font-bold text-emeraldbrand-900 border-r border-slateink-200">RISHH</td>
-                  <td class="py-3.5 px-5 text-slateink-700 border-r border-slateink-200">Natural sparkling hibiscus drinks</td>
-                  <td class="py-3.5 px-5 border-r border-slateink-200 hidden sm:table-cell">
-                    <span class="inline-block font-mono text-[11px] bg-emeraldbrand-50 text-emeraldbrand-900 px-2 py-0.5 rounded border border-emeraldbrand-100">Botanical Sparkling</span>
-                  </td>
-                  <td class="py-3.5 px-5 font-mono text-xs font-semibold">
-                    <a href="https://drinkrishh.co.uk/" target="_blank" rel="noopener noreferrer" class="text-emeraldbrand-800 hover:text-brass-600 inline-flex items-center gap-1 underline underline-offset-2">
-                      <span>drinkrishh.co.uk</span>
-                      <span aria-hidden="true">&#8599;</span>
-                    </a>
-                  </td>
-                </tr>
-
-                <tr data-segment="spirits functional" class="bg-slateink-50/60 hover:bg-emeraldbrand-50/60 transition-colors">
-                  <td class="py-3.5 px-5 font-mono text-xs text-slateink-500 border-r border-slateink-200">CL-08</td>
-                  <td class="py-3.5 px-5 font-display font-bold text-emeraldbrand-900 border-r border-slateink-200">KARMACEUTICALS</td>
-                  <td class="py-3.5 px-5 text-slateink-700 border-r border-slateink-200">Functional botanical elixirs &amp; 0% alcohol-free serves</td>
-                  <td class="py-3.5 px-5 border-r border-slateink-200 hidden sm:table-cell">
-                    <span class="inline-block font-mono text-[11px] bg-brass-100 text-brass-600 px-2 py-0.5 rounded border border-brass-400/30">Functional Elixir</span>
-                  </td>
-                  <td class="py-3.5 px-5 font-mono text-xs font-semibold">
-                    <a href="https://karma-ceuticals.co.uk/" target="_blank" rel="noopener noreferrer" class="text-emeraldbrand-800 hover:text-brass-600 inline-flex items-center gap-1 underline underline-offset-2">
-                      <span>karma-ceuticals.co.uk</span>
-                      <span aria-hidden="true">&#8599;</span>
-                    </a>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
+        <div class="grid-2" style="align-items:center; margin-bottom:32px;">
+          <div class="card">
+            <div class="card-code">FORMULATION CATEGORIES</div>
+            <h3>Core beverage &amp; RTD categories</h3>
+            <ul class="check-list check-list-lg">
+              <li>Premium soft drinks, mixers and tonics</li>
+              <li>Non-alcoholic spirits and RTDs</li>
+              <li>Vodka-based and alcoholic RTDs</li>
+              <li>Iced teas, yerba mate and botanical drinks</li>
+              <li>Functional and adaptogenic beverages</li>
+              <li>Flavoured waters and low-sugar drinks</li>
+              <li>Spiked sodas, sparkling drinks and still drinks</li>
+            </ul>
           </div>
-          <div class="bg-slateink-50 border-t border-slateink-200 px-5 py-3 text-xs text-slateink-600 flex flex-wrap items-center justify-between gap-2">
-            <span><strong>Portfolio Note:</strong> Coco Amore operates its chocolatier storefront at <em>cocoa-amore.co.uk</em> alongside its beverage brand, Babao Cacao, at <em>babaocacao.com</em>.</span>
-            <span class="font-mono text-[11px] text-emeraldbrand-900">VERIFIED UK CLIENT DIRECTORY</span>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- 6. DRINKS WE CAN HELP DEVELOP + FEATURED BOTANICAL BOTTLE & CAN PHOTOGRAPH -->
-    <section id="drinks" class="py-14 sm:py-18 bg-white border-b border-slateink-300">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="pb-4 border-b-2 border-emeraldbrand-900 mb-8">
-          <div class="font-mono text-xs font-bold uppercase tracking-widest text-emeraldbrand-700">
-            SECTION 03 // BEVERAGE FORMATS &amp; BOTANICAL R&amp;D
-          </div>
-          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slateink-900 mt-1">
-            Drinks we can help develop
-          </h2>
+          <figure class="figure-frame">
+            <div class="figure-header">
+              <span style="color:var(--brass-400);">FIG. 01 &mdash; BOTTLING, CANNING &amp; BOTANICAL FORMULATION</span>
+              <span>500ML BOTTLE &bull; 250ML SLIMLINE CAN</span>
+            </div>
+            <img src="hero-drinks.jpg" alt="Botanical spirit bottle, crystal highball serve and 250ml slimline can developed by Lovely Developments" loading="lazy" />
+            <figcaption class="figure-caption">
+              Finished bottle and slimline can formats developed and produced at our SALSA-approved facility near Bristol.
+            </figcaption>
+          </figure>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-10">
-          <!-- Left 6 Columns: Drinks Category Checklist -->
-          <div class="lg:col-span-6 border border-slateink-300 rounded-md overflow-hidden bg-white spec-shadow">
-            <div class="bg-emeraldbrand-900 text-white px-5 py-3 font-mono text-xs font-bold uppercase tracking-wider">
-              CATEGORIES &amp; FORMATS DEVELOPED
-            </div>
-            <div class="p-5 sm:p-6">
-              <p class="text-sm sm:text-base text-slateink-600 mb-5 leading-relaxed">
-                We work across a wide range of soft drinks, functional drinks, mixers and RTDs:
-              </p>
-              <ul class="divide-y divide-slateink-200 border-t border-b border-slateink-200 text-sm text-slateink-800">
-                <li class="py-3 flex items-center justify-between gap-3">
-                  <span class="flex items-center gap-2.5 font-medium">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Premium soft drinks, mixers and tonics</span>
-                  </span>
-                  <span class="font-mono text-[10px] uppercase bg-emeraldbrand-50 text-emeraldbrand-900 px-2 py-0.5 rounded border border-emeraldbrand-100 shrink-0">CAN / BOTTLE</span>
-                </li>
-                <li class="py-3 flex items-center justify-between gap-3">
-                  <span class="flex items-center gap-2.5 font-medium">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Non-alcoholic spirits and RTDs</span>
-                  </span>
-                  <span class="font-mono text-[10px] uppercase bg-emeraldbrand-50 text-emeraldbrand-900 px-2 py-0.5 rounded border border-emeraldbrand-100 shrink-0">0.0% ABV</span>
-                </li>
-                <li class="py-3 flex items-center justify-between gap-3">
-                  <span class="flex items-center gap-2.5 font-medium">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Vodka-based and alcoholic RTDs</span>
-                  </span>
-                  <span class="font-mono text-[10px] uppercase bg-brass-100 text-brass-600 px-2 py-0.5 rounded border border-brass-400/30 shrink-0">ALCOHOL RTD</span>
-                </li>
-                <li class="py-3 flex items-center justify-between gap-3">
-                  <span class="flex items-center gap-2.5 font-medium">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Iced teas, yerba mate and botanical drinks</span>
-                  </span>
-                  <span class="font-mono text-[10px] uppercase bg-emeraldbrand-50 text-emeraldbrand-900 px-2 py-0.5 rounded border border-emeraldbrand-100 shrink-0">INFUSED</span>
-                </li>
-                <li class="py-3 flex items-center justify-between gap-3">
-                  <span class="flex items-center gap-2.5 font-medium">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Functional and adaptogenic beverages</span>
-                  </span>
-                  <span class="font-mono text-[10px] uppercase bg-emeraldbrand-50 text-emeraldbrand-900 px-2 py-0.5 rounded border border-emeraldbrand-100 shrink-0">FUNCTIONAL</span>
-                </li>
-                <li class="py-3 flex items-center justify-between gap-3">
-                  <span class="flex items-center gap-2.5 font-medium">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Flavoured waters and low-sugar drinks</span>
-                  </span>
-                  <span class="font-mono text-[10px] uppercase bg-emeraldbrand-50 text-emeraldbrand-900 px-2 py-0.5 rounded border border-emeraldbrand-100 shrink-0">LOW SUGAR</span>
-                </li>
-                <li class="py-3 flex items-center justify-between gap-3">
-                  <span class="flex items-center gap-2.5 font-medium">
-                    <span class="font-mono text-emeraldbrand-800 font-bold">&#10003;</span>
-                    <span>Spiked sodas, sparkling drinks and still drinks</span>
-                  </span>
-                  <span class="font-mono text-[10px] uppercase bg-brass-100 text-brass-600 px-2 py-0.5 rounded border border-brass-400/30 shrink-0">SPARKLING / STILL</span>
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- Right 6 Columns: Framed Showcase Photograph of 500ml Botanical Spirit & 250ml Slimline Can -->
-          <div class="lg:col-span-6">
-            <figure class="border border-slateink-300 rounded-md overflow-hidden bg-slateink-50 spec-shadow">
-              <div class="bg-emeraldbrand-950 text-white px-4 py-2.5 flex items-center justify-between border-b border-emeraldbrand-800">
-                <span class="font-mono text-[11px] font-bold uppercase tracking-wider text-brass-400">
-                  FIG. 01 // BOTTLING, CANNING &amp; BOTANICAL R&amp;D
-                </span>
-                <span class="font-mono text-[11px] text-emeraldbrand-100">
-                  500ML BOTTLE &bull; 250ML SLIMLINE CAN
-                </span>
-              </div>
-
-              <div class="relative bg-emeraldbrand-900/10 aspect-[4/3] w-full overflow-hidden">
-                <img
-                  src="hero-drinks.png"
-                  alt="500ml non-alcoholic botanical spirit bottle, crystal highball serve with lime, and 250ml Lovely Elderflower & Rose slimline can surrounded by botanical foliage"
-                  class="w-full h-full object-cover"
-                  onerror="this.onerror=null; this.src='https://placehold.co/900x675/0E4D45/FBF6E8?text=Lovely+Developments+%7C+500ml+Botanical+Bottle+%26+250ml+Slimline+Can';"
-                />
-              </div>
-
-              <figcaption class="px-4 py-3 bg-slateink-50 border-t border-slateink-200 flex flex-wrap items-center justify-between gap-2 text-xs text-slateink-600">
-                <span>From <strong>0.0% botanical distillates</strong> in 500ml glass bottles to <strong>sparkling floral &amp; botanical serves</strong> in 250ml slimline cans.</span>
-                <span class="font-mono text-[11px] text-emeraldbrand-900 font-semibold">BRISTOL FACILITY</span>
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <!-- Two-Column Cards: Botanical & Ingredient Research + Who We Work With -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div class="border border-slateink-300 border-t-4 border-t-emeraldbrand-900 rounded-md p-6 bg-slateink-50/60">
-            <div class="font-mono text-xs font-bold uppercase tracking-wider text-emeraldbrand-800 mb-1.5">
-              IN-HOUSE DISTILLATION &amp; EXTRACTION
-            </div>
-            <h3 class="font-display font-bold text-xl text-slateink-900 mb-3">
-              Botanical and ingredient research
-            </h3>
-            <p class="text-sm text-slateink-600 leading-relaxed mb-3">
+        <div class="grid-2">
+          <div class="card card-top-emerald">
+            <div class="card-code">IN-HOUSE DISTILLATION &amp; EXTRACTION</div>
+            <h3>Botanical and ingredient research</h3>
+            <p>
               Alongside drink development, we can support more experimental botanical and ingredient work, including small-scale plant distillation, hydrosol production, botanical extraction trials and flavour exploration from herbs, flowers and plants.
             </p>
-            <p class="text-sm text-slateink-600 leading-relaxed">
+            <p>
               This is particularly useful for brands looking to create something distinctive using natural, botanical or field-to-bottle ingredients.
             </p>
           </div>
 
-          <div class="border border-slateink-300 border-t-4 border-t-brass-500 rounded-md p-6 bg-slateink-50/60">
-            <div class="font-mono text-xs font-bold uppercase tracking-wider text-brass-600 mb-1.5">
-              FOUNDERS, BRANDS &amp; HOSPITALITY
-            </div>
-            <h3 class="font-display font-bold text-xl text-slateink-900 mb-3">
-              Who we work with
-            </h3>
-            <p class="text-sm text-slateink-600 leading-relaxed mb-3">
+          <div class="card card-top-brass">
+            <div class="card-code">FOUNDERS, BRANDS &amp; HOSPITALITY</div>
+            <h3>Who we work with</h3>
+            <p>
               We support start-ups, existing drinks brands, hospitality groups, agencies, wellness companies and businesses looking to launch or improve a beverage product.
             </p>
-            <p class="text-sm text-slateink-600 leading-relaxed">
+            <p>
               Some clients come to us with a detailed brief and target specification. Others have a rough idea, a kitchen sample or a flavour they want to bring to life.
             </p>
           </div>
@@ -1000,302 +1676,251 @@
       </div>
     </section>
 
-    <!-- 7. PROJECT WORKFLOW ('HOW PROJECTS USUALLY WORK') -->
-    <section id="workflow" class="py-14 sm:py-18 bg-slateink-50 border-b border-slateink-300">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col md:flex-row md:items-end justify-between pb-4 border-b-2 border-emeraldbrand-900 mb-8 gap-4">
+    <!-- SECTION 04: WORKFLOW ('HOW PROJECTS USUALLY WORK') -->
+    <section id="workflow" class="section bg-white">
+      <div class="container">
+        <div class="section-header">
           <div>
-            <div class="font-mono text-xs font-bold uppercase tracking-widest text-emeraldbrand-700">
-              SECTION 04 // STRUCTURED DELIVERY PROCESS
-            </div>
-            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slateink-900 mt-1">
-              How projects usually work
-            </h2>
+            <div class="section-kicker">SECTION 04 // STRUCTURED DELIVERY PROCESS</div>
+            <h2 class="section-title">How projects usually work</h2>
           </div>
-          <p class="text-sm text-slateink-600 max-w-md">
-            Six transparent stages taking your beverage from initial brief to trial production and full technical handover.
+          <p class="section-desc">
+            Six structured stages guiding your beverage from initial discussion to trial production and technical documentation.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          <div class="bg-white border border-slateink-300 rounded-md p-5">
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-mono text-xs font-bold bg-emeraldbrand-900 text-white px-2.5 py-1 rounded">STEP 01</span>
-              <span class="font-mono text-[11px] text-slateink-400">DISCOVERY</span>
+        <div class="grid-3">
+          <div class="step-card">
+            <div class="step-top">
+              <span class="step-badge">STEP 01</span>
+              <span class="step-phase">DISCOVERY</span>
             </div>
-            <h3 class="font-display font-bold text-base text-slateink-900 mb-2">Initial discussion</h3>
-            <p class="text-sm text-slateink-600 leading-relaxed">
-              We review the product idea, target market, packaging format, production goals and budget.
-            </p>
+            <h3>Initial discussion</h3>
+            <p>We review the product idea, target market, packaging format, production goals and budget.</p>
           </div>
 
-          <div class="bg-white border border-slateink-300 rounded-md p-5">
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-mono text-xs font-bold bg-emeraldbrand-900 text-white px-2.5 py-1 rounded">STEP 02</span>
-              <span class="font-mono text-[11px] text-slateink-400">PROPOSAL</span>
+          <div class="step-card">
+            <div class="step-top">
+              <span class="step-badge">STEP 02</span>
+              <span class="step-phase">PROPOSAL</span>
             </div>
-            <h3 class="font-display font-bold text-base text-slateink-900 mb-2">Scope and proposal</h3>
-            <p class="text-sm text-slateink-600 leading-relaxed">
-              We agree the support needed, such as recipe development, refinement, testing or short-run production.
-            </p>
+            <h3>Scope and proposal</h3>
+            <p>We agree the support needed, such as recipe development, refinement, testing or short-run production.</p>
           </div>
 
-          <div class="bg-white border border-slateink-300 rounded-md p-5">
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-mono text-xs font-bold bg-emeraldbrand-900 text-white px-2.5 py-1 rounded">STEP 03</span>
-              <span class="font-mono text-[11px] text-slateink-400">ITERATION</span>
+          <div class="step-card">
+            <div class="step-top">
+              <span class="step-badge">STEP 03</span>
+              <span class="step-phase">ITERATION</span>
             </div>
-            <h3 class="font-display font-bold text-base text-slateink-900 mb-2">Recipe and samples</h3>
-            <p class="text-sm text-slateink-600 leading-relaxed">
-              We create or refine the drink, produce samples and make adjustments based on feedback.
-            </p>
+            <h3>Recipe and samples</h3>
+            <p>We create or refine the drink, produce samples and make adjustments based on feedback.</p>
           </div>
 
-          <div class="bg-white border border-slateink-300 rounded-md p-5">
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-mono text-xs font-bold bg-emeraldbrand-900 text-white px-2.5 py-1 rounded">STEP 04</span>
-              <span class="font-mono text-[11px] text-slateink-400">COMPLIANCE</span>
+          <div class="step-card">
+            <div class="step-top">
+              <span class="step-badge">STEP 04</span>
+              <span class="step-phase">COMPLIANCE</span>
             </div>
-            <h3 class="font-display font-bold text-base text-slateink-900 mb-2">Technical review</h3>
-            <p class="text-sm text-slateink-600 leading-relaxed">
-              We consider pH, shelf life, allergens, nutrition, label information and production method.
-            </p>
+            <h3>Technical review</h3>
+            <p>We consider pH, shelf life, allergens, nutrition, label information and production method.</p>
           </div>
 
-          <div class="bg-white border border-slateink-300 rounded-md p-5">
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-mono text-xs font-bold bg-emeraldbrand-900 text-white px-2.5 py-1 rounded">STEP 05</span>
-              <span class="font-mono text-[11px] text-slateink-400">PRODUCTION</span>
+          <div class="step-card">
+            <div class="step-top">
+              <span class="step-badge">STEP 05</span>
+              <span class="step-phase">PRODUCTION</span>
             </div>
-            <h3 class="font-display font-bold text-base text-slateink-900 mb-2">Trial production</h3>
-            <p class="text-sm text-slateink-600 leading-relaxed">
-              Where required, we produce a short run for market testing, launch stock or buyer samples.
-            </p>
+            <h3>Trial production</h3>
+            <p>Where required, we produce a short run for market testing, launch stock or buyer samples.</p>
           </div>
 
-          <div class="bg-white border border-slateink-300 border-b-4 border-b-brass-500 rounded-md p-5">
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-mono text-xs font-bold bg-brass-500 text-white px-2.5 py-1 rounded">STEP 06</span>
-              <span class="font-mono text-[11px] text-slateink-400">HANDOVER</span>
+          <div class="step-card step-card-final">
+            <div class="step-top">
+              <span class="step-badge step-badge-brass">STEP 06</span>
+              <span class="step-phase">HANDOVER</span>
             </div>
-            <h3 class="font-display font-bold text-base text-slateink-900 mb-2">Documentation</h3>
-            <p class="text-sm text-slateink-600 leading-relaxed">
-              We can provide recipe sheets, technical data sheets, production notes and lab results where applicable.
-            </p>
+            <h3>Documentation</h3>
+            <p>We can provide recipe sheets, technical data sheets, production notes and lab results where applicable.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 8. PRICING & NETLIFY PROJECT ENQUIRY FORM -->
-    <section class="py-14 sm:py-20 bg-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+    <!-- SECTION 05: PRICING & DISCOVERY CALL (NETLIFY FORM) -->
+    <section class="section bg-tint" style="border-bottom:none;">
+      <div class="container split-5-7">
+        <!-- Left Column: Pricing Factors & Facility Details -->
+        <div>
+          <div class="section-kicker">SECTION 05 // COMMERCIAL SCOPE &amp; ENQUIRY</div>
+          <h2 class="section-title" style="margin-bottom:16px;">Pricing &amp; project scoping</h2>
 
-          <!-- Left 5 Columns: Pricing & Direct Facility Details -->
-          <div class="lg:col-span-5 space-y-6">
+          <p style="color:var(--slate-600); font-size:15px; margin-bottom:14px;">
+            Every project is different, so pricing depends on the scope of work, complexity of the recipe, ingredients, packaging format, testing requirements and production volume.
+          </p>
+          <p style="color:var(--slate-600); font-size:15px; margin-bottom:14px;">
+            Typical factors include the number of products or flavours, level of recipe development required, ingredient complexity, whether lab testing is needed, packaging format, production volume (see our <a href="#short-run-limits" style="font-weight:700; text-decoration:underline;">guide canning rates</a> above) and the level of technical documentation required.
+          </p>
+          <p style="color:var(--slate-900); font-weight:600; font-size:15px; margin-bottom:24px;">
+            Once we understand the project, we can provide a clear proposal or quotation.
+          </p>
+
+          <div class="panel-box">
+            <div class="panel-header-dark">
+              <div class="spec-card-title" style="font-size:12.5px;">Direct Facility Contact</div>
+              <span class="panel-tag panel-tag-dark">BRISTOL</span>
+            </div>
+            <table class="spec-table">
+              <tbody>
+                <tr>
+                  <th scope="row">Email</th>
+                  <td><a href="mailto:hello@lovelydevelopments.co.uk" class="mono" style="font-size:12.5px; font-weight:600;">hello@lovelydevelopments.co.uk</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Telephone</th>
+                  <td><a href="tel:+447542517135" class="mono" style="font-size:12.5px; font-weight:700; color:var(--slate-900);">07542 517135</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Address</th>
+                  <td>The Old Sawmill, Home Farm, Barrow Court Lane, Bristol BS48 3RW</td>
+                </tr>
+                <tr>
+                  <th scope="row">Certification</th>
+                  <td><strong>SALSA Approved</strong> &amp; HACCP Controlled</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Right Column: Exact Netlify Form -->
+        <div id="contact" class="panel-box">
+          <div class="panel-header-dark">
             <div>
-              <div class="font-mono text-xs font-bold uppercase tracking-widest text-emeraldbrand-700">
-                SECTION 05 // COMMERCIAL SCOPE &amp; ENQUIRY
-              </div>
-              <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slateink-900 mt-1">
-                Pricing
-              </h2>
+              <div class="spec-card-kicker">New Project Enquiry</div>
+              <div class="spec-card-title">Ready to discuss a drink project?</div>
             </div>
-
-            <div class="space-y-3.5 text-sm sm:text-base text-slateink-600 leading-relaxed">
-              <p>
-                Every project is different, so pricing depends on the scope of work, complexity of the recipe, ingredients, packaging format, testing requirements and production volume.
-              </p>
-              <p>
-                Typical factors include the number of products or flavours, level of recipe development required, ingredient complexity, whether lab testing is needed, packaging format, production volume and the level of technical documentation required.
-              </p>
-              <p class="font-medium text-slateink-800">
-                Once we understand the project, we can provide a clear proposal or quotation.
-              </p>
-            </div>
-
-            <!-- Structured Facility Contact Card -->
-            <div class="border border-slateink-300 rounded-md overflow-hidden bg-slateink-50">
-              <div class="bg-emeraldbrand-900 text-white px-4 py-2.5 font-mono text-xs font-bold uppercase tracking-wider">
-                DIRECT FACILITY CONTACT
-              </div>
-              <div class="divide-y divide-slateink-200 text-sm">
-                <div class="px-4 py-3 flex justify-between gap-4">
-                  <span class="font-semibold text-slateink-600">Email</span>
-                  <a href="mailto:hello@lovelydevelopments.co.uk" class="font-mono text-xs text-emeraldbrand-800 hover:underline text-right">hello@lovelydevelopments.co.uk</a>
-                </div>
-                <div class="px-4 py-3 flex justify-between gap-4">
-                  <span class="font-semibold text-slateink-600">Telephone</span>
-                  <a href="tel:+447542517135" class="font-mono text-xs font-semibold text-slateink-900 hover:text-emeraldbrand-800 text-right">07542 517135</a>
-                </div>
-                <div class="px-4 py-3 flex justify-between gap-4">
-                  <span class="font-semibold text-slateink-600">Site Address</span>
-                  <span class="text-xs text-slateink-800 text-right">
-                    The Old Sawmill, Home Farm,<br />
-                    Barrow Court Lane, Bristol BS48 3RW
-                  </span>
-                </div>
-                <div class="px-4 py-3 flex justify-between gap-4">
-                  <span class="font-semibold text-slateink-600">Accreditation</span>
-                  <span class="font-mono text-xs text-emeraldbrand-900 font-semibold text-right">SALSA Approved Facility</span>
-                </div>
-              </div>
-            </div>
+            <span class="panel-tag panel-tag-dark">DISCOVERY CALL</span>
           </div>
 
-          <!-- Right 7 Columns: Exact Netlify Form -->
-          <div id="contact" class="lg:col-span-7">
-            <div class="bg-white border border-slateink-300 rounded-md overflow-hidden spec-shadow">
-              <div class="bg-emeraldbrand-900 text-white px-6 py-3.5 flex items-center justify-between border-b border-emeraldbrand-950">
-                <span class="font-mono text-xs font-bold uppercase tracking-wider text-brass-400">
-                  NEW PROJECT ENQUIRY // DISCOVERY CALL
-                </span>
-                <span class="font-mono text-[11px] text-emeraldbrand-100">
-                  SALSA SITE &bull; BRISTOL
-                </span>
+          <div style="padding:28px 24px;">
+            <p style="margin:0 0 20px; font-size:14.5px; color:var(--slate-600);">
+              Tell us a little about what you are working on and we’ll come back to arrange a discovery call.
+            </p>
+
+            <form action="/?s=1" method="post" name="contact" data-netlify="true" netlify-honeypot="bot-field">
+              <input type="hidden" name="form-name" value="contact" />
+              <input type="hidden" id="custom-subject" name="subject" value="" />
+              <p class="sr-only" aria-hidden="true">
+                <label>Don’t fill this out if you’re human: <input name="bot-field" /></label>
+              </p>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="name" class="form-label">Name <span class="req-star">*</span></label>
+                  <input type="text" id="name" name="name" autocomplete="name" required class="form-control" />
+                </div>
+
+                <div class="form-group">
+                  <label for="company" class="form-label">Company</label>
+                  <input type="text" id="company" name="company" autocomplete="organization" class="form-control" />
+                </div>
               </div>
 
-              <div class="p-6 sm:p-8">
-                <h2 class="font-display font-extrabold text-xl sm:text-2xl text-slateink-900 mb-2">
-                  Ready to discuss a drink project?
-                </h2>
-                <p class="text-sm text-slateink-600 mb-6">
-                  Tell us a little about what you are working on and we’ll come back to arrange a discovery call.
-                </p>
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="email" class="form-label">Email address <span class="req-star">*</span></label>
+                  <input type="email" id="email" name="email" autocomplete="email" required class="form-control" />
+                </div>
 
-                <!-- Netlify-Compatible Form with Exact Field Names & Dynamic Subject Hook -->
-                <form action="/?s=1" method="post" name="contact" data-netlify="true" class="space-y-4">
-                  <input type="hidden" name="form-name" value="contact" />
-                  <input type="hidden" id="custom-subject" name="subject" value="" />
-
-                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                      <label for="name" class="block text-xs font-bold uppercase tracking-wider text-slateink-700 mb-1.5">
-                        Name <span class="text-brass-600">*</span>
-                      </label>
-                      <input type="text" id="name" name="name" autocomplete="name" required
-                        class="w-full px-3.5 py-2.5 text-sm bg-slateink-50 border border-slateink-300 rounded-md focus:outline-none focus:bg-white focus:border-emeraldbrand-800 focus:ring-1 focus:ring-emeraldbrand-800" />
-                    </div>
-
-                    <div>
-                      <label for="company" class="block text-xs font-bold uppercase tracking-wider text-slateink-700 mb-1.5">
-                        Company
-                      </label>
-                      <input type="text" id="company" name="company" autocomplete="organization"
-                        class="w-full px-3.5 py-2.5 text-sm bg-slateink-50 border border-slateink-300 rounded-md focus:outline-none focus:bg-white focus:border-emeraldbrand-800 focus:ring-1 focus:ring-emeraldbrand-800" />
-                    </div>
-                  </div>
-
-                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                      <label for="email" class="block text-xs font-bold uppercase tracking-wider text-slateink-700 mb-1.5">
-                        Email address <span class="text-brass-600">*</span>
-                      </label>
-                      <input type="email" id="email" name="email" autocomplete="email" required
-                        class="w-full px-3.5 py-2.5 text-sm bg-slateink-50 border border-slateink-300 rounded-md focus:outline-none focus:bg-white focus:border-emeraldbrand-800 focus:ring-1 focus:ring-emeraldbrand-800" />
-                    </div>
-
-                    <div>
-                      <label for="phone" class="block text-xs font-bold uppercase tracking-wider text-slateink-700 mb-1.5">
-                        Phone number
-                      </label>
-                      <input type="tel" id="phone" name="phone" autocomplete="tel"
-                        class="w-full px-3.5 py-2.5 text-sm bg-slateink-50 border border-slateink-300 rounded-md focus:outline-none focus:bg-white focus:border-emeraldbrand-800 focus:ring-1 focus:ring-emeraldbrand-800" />
-                    </div>
-                  </div>
-
-                  <div>
-                    <label for="project-stage" class="block text-xs font-bold uppercase tracking-wider text-slateink-700 mb-1.5">
-                      Project stage
-                    </label>
-                    <select id="project-stage" name="project_stage"
-                      class="w-full px-3.5 py-2.5 text-sm bg-slateink-50 border border-slateink-300 rounded-md focus:outline-none focus:bg-white focus:border-emeraldbrand-800 focus:ring-1 focus:ring-emeraldbrand-800">
-                      <option value="">Please select</option>
-                      <option>Early idea / concept</option>
-                      <option>Recipe already developed</option>
-                      <option>Need samples or a short run</option>
-                      <option>Need compliance or technical support</option>
-                      <option>Other</option>
-                    </select>
-                  </div>
-
-                  <div>
-                    <label for="message" class="block text-xs font-bold uppercase tracking-wider text-slateink-700 mb-1.5">
-                      Project details <span class="text-brass-600">*</span>
-                    </label>
-                    <textarea id="message" name="message" rows="5"
-                      placeholder="Tell us about the drink, packaging format, target volume, deadline and what support you need."
-                      required
-                      class="w-full px-3.5 py-2.5 text-sm bg-slateink-50 border border-slateink-300 rounded-md focus:outline-none focus:bg-white focus:border-emeraldbrand-800 focus:ring-1 focus:ring-emeraldbrand-800"></textarea>
-                  </div>
-
-                  <div class="pt-2">
-                    <button type="submit"
-                      class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-emeraldbrand-900 hover:bg-emeraldbrand-800 text-white font-semibold text-sm px-6 py-3.5 rounded-md border border-emeraldbrand-950 transition-colors shadow-sm cursor-pointer">
-                      <span>Arrange a discovery call</span>
-                      <svg class="w-4 h-4 text-brass-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                      </svg>
-                    </button>
-                  </div>
-                </form>
+                <div class="form-group">
+                  <label for="phone" class="form-label">Phone number</label>
+                  <input type="tel" id="phone" name="phone" autocomplete="tel" class="form-control" />
+                </div>
               </div>
-            </div>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="project-stage" class="form-label">Project stage</label>
+                  <select id="project-stage" name="project_stage" class="form-control">
+                    <option value="">Please select</option>
+                    <option>Early idea / concept</option>
+                    <option>Recipe already developed</option>
+                    <option>Need samples or a short run</option>
+                    <option>Need compliance or technical support</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="estimated-run-size" class="form-label">Estimated run size / scope</label>
+                  <select id="estimated-run-size" name="estimated_run_size" class="form-control">
+                    <option value="">Please select</option>
+                    <option>Samples / R&amp;D only</option>
+                    <option>100 &ndash; 500 cans (guide ~&pound;1.50/can)</option>
+                    <option>500 &ndash; 1,000 cans (guide ~&pound;1.00/can)</option>
+                    <option>1,000+ cans (guide ~&pound;0.85/can)</option>
+                    <option>Bottling pilot run</option>
+                    <option>Not sure yet</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Project details <span class="req-star">*</span></label>
+                <textarea id="message" name="message" placeholder="Tell us about the drink, packaging format, target volume, deadline and what support you need." required class="form-control"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">
+                <span>Arrange a discovery call</span>
+                <svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </button>
+            </form>
           </div>
-
         </div>
       </div>
     </section>
 
   </main>
 
-  <!-- OFFICIAL COMPANY FOOTER WITH SALSA ACCREDITATION -->
-  <footer class="bg-emeraldbrand-950 text-emeraldbrand-100 border-t-4 border-brass-500">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-emeraldbrand-800">
-        <div class="space-y-2.5">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded bg-emeraldbrand-900 border border-brass-500 text-white font-display font-extrabold text-base flex items-center justify-center shrink-0">
-              LD
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <div class="ld-monogram">LD</div>
+            <div>
+              <div class="footer-title">Lovely Developments LTD</div>
+              <div class="footer-sub">Drink Development &bull; Short-Run Production &bull; Technical Support</div>
             </div>
-            <strong class="font-display font-bold text-base uppercase tracking-wider text-white">
-              Lovely Developments LTD
-            </strong>
           </div>
-          <p class="text-sm text-emeraldbrand-100/90 leading-relaxed">
+          <p class="footer-contact">
             The Old Sawmill, Home Farm, Barrow Court Lane, Bristol BS48 3RW<br />
-            <a href="mailto:hello@lovelydevelopments.co.uk" class="text-white hover:text-brass-400 underline underline-offset-2">hello@lovelydevelopments.co.uk</a>
-            &middot;
-            <a href="tel:+447542517135" class="text-white hover:text-brass-400">07542 517135</a>
+            <a href="mailto:hello@lovelydevelopments.co.uk">hello@lovelydevelopments.co.uk</a> &middot; <a href="tel:+447542517135">07542 517135</a>
           </p>
         </div>
 
-        <div class="md:text-right space-y-2">
-          <img
-            src="salsa-logo.png"
-            alt="SALSA Approved logo"
-            class="w-36 md:ml-auto bg-white p-2 rounded"
-            onerror="this.style.display='none'; document.getElementById('salsa-fallback-badge').classList.remove('hidden');"
-          />
-          <div id="salsa-fallback-badge" class="hidden inline-flex items-center gap-2 bg-emeraldbrand-900 border border-brass-500 px-3.5 py-2 rounded font-mono text-xs font-bold text-white">
-            <span class="w-2 h-2 rounded-full bg-brass-400"></span>
-            <span>SALSA APPROVED SUPPLIER</span>
+        <div class="salsa-box">
+          <div class="salsa-badge-card">
+            <img src="salsa-logo.png" alt="SALSA Approved logo" onerror="this.parentElement.style.display='none'" />
           </div>
-          <p class="text-xs text-emeraldbrand-100/80">
+          <div style="font-size:12.5px; color:var(--emerald-100);">
             Proudly SALSA-approved for Safe and Local Supplier Approval.
-          </p>
+          </div>
         </div>
       </div>
 
-      <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 font-mono text-xs text-emeraldbrand-100/80">
+      <div class="footer-bottom">
         <span>&copy; 2026 Lovely Developments LTD. All rights reserved.</span>
-        <span>Company Number: 12313667</span>
+        <span>Company Number: 12313667 &bull; Registered in England &amp; Wales</span>
       </div>
     </div>
   </footer>
 
-  <!-- SCRIPTS: NETLIFY POPUP + DYNAMIC SUBJECT + CLIENT FILTER + MOBILE MENU -->
+  <!-- SCRIPTS: NETLIFY CONFIRMATION + DYNAMIC SUBJECT + MOBILE DRAWER -->
   <script>
     document.addEventListener("DOMContentLoaded", function () {
       // 1. Netlify ?s=1 Thank-You Banner
@@ -1303,14 +1928,14 @@
       if (queryParams.get("s") === "1") {
         const popup = document.getElementById("thank-you-popup");
         if (popup) {
-          popup.classList.remove("hidden");
-          setTimeout(() => {
-            popup.classList.add("hidden");
+          popup.classList.add("visible");
+          setTimeout(function () {
+            popup.classList.remove("visible");
           }, 5000);
         }
       }
 
-      // 2. Netlify Form Dynamic Subject Field
+      // 2. Dynamic Subject Line on Netlify Form Submit
       const form = document.querySelector('form[name="contact"]');
       const nameField = document.getElementById("name");
       const companyField = document.getElementById("company");
@@ -1320,64 +1945,39 @@
         form.addEventListener("submit", function () {
           const name = nameField.value.trim() || "New Enquiry";
           const company = companyField.value.trim();
-          const today = new Date();
-          const formattedDate = today.toISOString().split("T")[0];
+          const today = new Date().toISOString().split("T")[0];
           subjectField.value = company
-            ? `New Enquiry from: ${name} at ${company} – ${formattedDate}`
-            : `New Enquiry from: ${name} – ${formattedDate}`;
+            ? "New Enquiry from: " + name + " at " + company + " – " + today
+            : "New Enquiry from: " + name + " – " + today;
         });
       }
 
-      // 3. Preset Project Stage Links
+      // 3. Preset Project Stage Selector
       const stageSelect = document.getElementById("project-stage");
-      document.querySelectorAll(".preset-trigger").forEach(trigger => {
-        trigger.addEventListener("click", () => {
-          const preset = trigger.getAttribute("data-preset");
+      document.querySelectorAll(".preset-trigger").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const preset = btn.getAttribute("data-preset");
           if (stageSelect && preset) {
             stageSelect.value = preset;
           }
         });
       });
 
-      // 4. Mobile Navigation Drawer Toggle
+      // 4. Mobile Navigation Menu Toggle
       const mobileBtn = document.getElementById("mobile-menu-btn");
       const mobileMenu = document.getElementById("mobile-menu");
       if (mobileBtn && mobileMenu) {
-        mobileBtn.addEventListener("click", () => {
-          const isHidden = mobileMenu.classList.toggle("hidden");
-          mobileBtn.setAttribute("aria-expanded", String(!isHidden));
+        mobileBtn.addEventListener("click", function () {
+          const isOpen = mobileMenu.classList.toggle("open");
+          mobileBtn.setAttribute("aria-expanded", String(isOpen));
         });
-        mobileMenu.querySelectorAll("a").forEach(link => {
-          link.addEventListener("click", () => {
-            mobileMenu.classList.add("hidden");
+        mobileMenu.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            mobileMenu.classList.remove("open");
             mobileBtn.setAttribute("aria-expanded", "false");
           });
         });
       }
-
-      // 5. Client Showcase Category Filter
-      const filterButtons = document.querySelectorAll(".client-filter-btn");
-      const clientRows = document.querySelectorAll("#client-table-body tr");
-      filterButtons.forEach(btn => {
-        btn.addEventListener("click", () => {
-          const filter = btn.getAttribute("data-filter");
-          filterButtons.forEach(b => {
-            b.classList.remove("bg-emeraldbrand-900", "text-white", "border-emeraldbrand-900");
-            b.classList.add("bg-white", "text-slateink-700", "border-slateink-300");
-          });
-          btn.classList.remove("bg-white", "text-slateink-700", "border-slateink-300");
-          btn.classList.add("bg-emeraldbrand-900", "text-white", "border-emeraldbrand-900");
-
-          clientRows.forEach(row => {
-            const segments = (row.getAttribute("data-segment") || "").split(" ");
-            if (filter === "all" || segments.includes(filter)) {
-              row.classList.remove("hidden");
-            } else {
-              row.classList.add("hidden");
-            }
-          });
-        });
-      });
     });
   </script>
 
